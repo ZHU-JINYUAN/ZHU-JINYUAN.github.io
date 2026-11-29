@@ -8,7 +8,7 @@ image: z-gain.png
 
 ## Summary
 
-My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using steady RANS CFD in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published with me as a co-author ([Wan et al., 2023](#citation)).
+My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using steady RANS CFD in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published in a journal, with me as the last author ([Wan et al., 2023](#citation)).
 
 Main result: with an **80 mm** horizontal plate, the L-shaped baffle lowered the shell-side pressure drop by **11–13 %** and raised the overall performance factor by **12.3–13.7 %** across the three inlet velocities tested.
 
@@ -16,7 +16,7 @@ Main result: with an **80 mm** horizontal plate, the L-shaped baffle lowered the
 
 ## My role
 
-For the thesis I built the geometry in SolidWorks and ran the Fluent simulations. The journal version appeared in 2023 with me as a co-author.
+For the thesis I built the geometry in SolidWorks and ran the Fluent simulations. The journal version appeared in 2023; I am the last author.
 
 ## Case setup
 
