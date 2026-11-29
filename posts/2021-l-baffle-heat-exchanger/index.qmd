@@ -8,7 +8,7 @@ image: z-gain.png
 
 ## Summary
 
-My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using steady RANS CFD in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published in a journal, with me as the last author ([Wan et al., 2023](#citation)).
+My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using RANS CFD (standard *k*–*ε*) in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published in a journal, with me as the last author ([Wan et al., 2023](#citation)).
 
 Main result: with an **80 mm** horizontal plate, the L-shaped baffle lowered the shell-side pressure drop by **11–13 %** and raised the overall performance factor by **12.3–13.7 %** across the three inlet velocities tested.
 
@@ -22,7 +22,7 @@ For the thesis I built the geometry in SolidWorks and ran the Fluent simulations
 
 | Item | Setting |
 |---|---|
-| Solver | ANSYS Fluent 2020, steady, incompressible, no internal heat source |
+| Solver | ANSYS Fluent 2020, incompressible, no internal heat source |
 | Turbulence model | Standard *k*–*ε* |
 | Shell side | Liquid water, inlet 20 °C, inlet velocity 1, 3 and 5 m/s |
 | Tube side | Engine oil, inlet 100 °C, inlet velocity 0.5 m/s |
@@ -32,11 +32,59 @@ For the thesis I built the geometry in SolidWorks and ran the Fluent simulations
 
 ## Mesh independence
 
-Six meshes from 0.42 to 2.59 million cells were compared, using the outlet temperatures of both streams as the check quantity. The 1.35-million-cell mesh was chosen as the trade-off between accuracy and cost.
+Six meshes from 0.42 to 2.59 million cells were compared, using the outlet temperatures of both streams as the check quantity. Results on the 1.35-million and 1.71-million-cell meshes differed by **2.56 %**, so the 1.35-million-cell mesh was chosen to save computing time. That 2.56 % is the only quantified numerical uncertainty in the study.
 
 ## Reference solution and error
 
 **None.** The study compares designs against each other in the same CFD setup; it was not checked against experiments or an empirical correlation. Treat the percentages as relative trends, not absolute predictions.
+
+## Results from the paper
+
+All figures in this section are from the published paper ([Wan et al., 2023](#citation)); captions are translated from Chinese. Horizontal-plate lengths of 20–200 mm are compared at three shell-side inlet velocities.
+
+### Model and mesh
+
+![Fig. 1 (paper). Mesh of the L-shaped baffle heat exchanger.](paper-fig-01.png){width=100%}
+
+![Fig. 2 (paper). Mesh quality (Element Quality) distribution.](paper-fig-02.png){width=80%}
+
+![Fig. 3 (paper). Hot- and cold-stream outlet temperatures versus mesh size (mesh independence).](paper-fig-03.png){width=70%}
+
+### Pressure
+
+![Fig. 4 (paper). Shell-side pressure field for different horizontal-plate lengths.](paper-fig-04.png){width=100%}
+
+::: {layout-ncol=3}
+![Fig. 5 (paper). Shell-side pressure loss, 1 m/s.](paper-fig-05.png){width=100%}
+![Fig. 6 (paper). Shell-side pressure loss, 3 m/s.](paper-fig-06.png){width=100%}
+![Fig. 7 (paper). Shell-side pressure loss, 5 m/s.](paper-fig-07.png){width=100%}
+:::
+
+### Temperature
+
+![Fig. 8 (paper). Shell-side temperature field for different horizontal-plate lengths.](paper-fig-08.png){width=100%}
+
+::: {layout-ncol=3}
+![Fig. 9 (paper). Shell-side outlet temperature, 1 m/s.](paper-fig-09.png){width=100%}
+![Fig. 10 (paper). Shell-side outlet temperature, 3 m/s.](paper-fig-10.png){width=100%}
+![Fig. 11 (paper). Shell-side outlet temperature, 5 m/s.](paper-fig-11.png){width=100%}
+:::
+
+### Velocity
+
+![Fig. 12 (paper). Velocity field, single-segmental baffle.](paper-fig-12.png){width=100%}
+
+![Fig. 13 (paper). Velocity field, L-shaped baffle with 80 mm horizontal plate.](paper-fig-13.png){width=100%}
+
+![Fig. 14 (paper). Velocity field, L-shaped baffle with 200 mm horizontal plate.](paper-fig-14.png){width=100%}
+
+### Overall performance (Z factor)
+
+::: {layout-ncol=3}
+![Fig. 15 (paper). Z factor, 1 m/s.](paper-fig-15.png){width=100%}
+![Fig. 16 (paper). Z factor, 3 m/s.](paper-fig-16.png){width=100%}
+![Fig. 17 (paper). Z factor, 5 m/s.](paper-fig-17.png){width=100%}
+:::
 
 ## Performance metric
 
@@ -52,7 +100,7 @@ where $\Delta t$ is the shell-side temperature difference between inlet and outl
 
 - **Validate the baseline** against a shell-side correlation (Kern or Bell–Delaware) before comparing designs.
 - **Use a standard metric** such as $(j/j_0)/(f/f_0)^{1/3}$ so the result can be compared with other baffle studies.
-- **Report uncertainty**: the mesh study shows how much the outlet temperature still moves between the finest meshes; that spread is the error bar on every percentage above.
+- **Report uncertainty**: the 2.56 % mesh difference is of the same order as some of the design differences (for example the 5.18 % temperature drop), so each comparison needs an error bar.
 
 ## Reproducing the figure
 
@@ -66,7 +114,15 @@ ax.bar(velocity, z_gain)
 
 ## AI assistance
 
-This page was drafted with AI help from the published paper and my thesis notes, then checked by me. The chart was redrawn by script from published numbers; no figures were copied from the paper.
+This page was drafted with AI help from the published paper and my thesis notes, then checked by me. The summary chart at the top was redrawn by script from published numbers. Figures 1–17 were cropped from the paper by script (`tools/crop_figures.py`) and are reproduced from Wan et al. (2023); captions were translated with AI help.
+
+## Full text
+
+- PDF (Chinese): [wan-2023-l-baffle.pdf](wan-2023-l-baffle.pdf)
+
+**Original abstract (Chinese):**
+
+> 换热器内折流板是影响其换热效率的关键部件，对折流板进行优化设计可以有效提高换热器的换热效率，从而提高能源利用率，节约能源。对新型 L 型折流板进行了研究，利用 CFD 原理，建立了 L 型折流板换热器的几何模型，并与普遍的单弓形折流板进行对比分析。结果表明 L 型折流板横板长度为 80 mm 时其综合性能最佳，压力损失较单弓形折流板降低了 11%~13%，当流速在 1~3 m/s 时，换热效率提高了 7.29%；当流速大于 3 m/s 时，最大降幅为 5.18%，且当流速为 1 m/s、3 m/s 和 5 m/s 时较单弓形折流板换热器综合性能分别提高了 12.3%、12.4%和 13.7%，为换热器工业设计提供了参考。
 
 ## Citation {#citation}
 
