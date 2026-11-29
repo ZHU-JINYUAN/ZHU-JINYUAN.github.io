@@ -1,0 +1,7 @@
+---
+title: "Publications"
+---
+
+## Journal articles
+
+- Wan P., Yu W., Ma Y., Zhang T., **Zhu J.** (2023). Optimization design of L-shaped baffles in heat exchangers (换热器内 L 型折流板的优化设计). *Liaoning Chemical Industry*, 52(7), 983–988. [doi:10.14029/j.cnki.issn1004-0935.2023.07.026](https://doi.org/10.14029/j.cnki.issn1004-0935.2023.07.026) · [Project notes](posts/2021-l-baffle-heat-exchanger/index.qmd)

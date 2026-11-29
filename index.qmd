@@ -1,0 +1,23 @@
+---
+title: "Jinyuan Zhu"
+subtitle: "Two-phase flow in porous media · CFD validated against experiments"
+toc: false
+listing:
+  id: latest
+  contents: posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title, description]
+---
+
+I am a PhD candidate in a joint program between the Eastern Institute of Technology, Ningbo and The Hong Kong Polytechnic University (expected graduation: 2028).
+
+My research is gas–liquid two-phase transport and phase equilibrium in porous media for hydrogen energy. I build CFD models of capillary-dominated flow and check them against microfluidic experiments.
+
+This site is my working notebook. Every case study states its conditions, mesh, reference solution and error, and marks which parts were AI-assisted.
+
+## Latest projects
+
+::: {#latest}
+:::

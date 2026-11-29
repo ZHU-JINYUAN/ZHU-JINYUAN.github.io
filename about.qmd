@@ -1,0 +1,20 @@
+---
+title: "About"
+---
+
+## Education
+
+- **PhD**, joint program, Eastern Institute of Technology, Ningbo & The Hong Kong Polytechnic University, 2024 – (expected 2028)
+- **MEng**, Naval Architecture and Ocean Engineering, Ningbo University
+- **BEng**, New Energy Science and Engineering, Shenyang Aerospace University, 2017 – 2021
+
+## Research experience
+
+- Two-phase transport and phase equilibrium in porous media for hydrogen energy (current)
+- High-pressure PVT experiments on CO₂–crude oil systems: sample preparation, apparatus operation and data acquisition
+- Monte Carlo simulation of multi-component gas adsorption on mineral surfaces
+- CFD of shell-and-tube heat exchangers (undergraduate thesis)
+
+## How this site is made
+
+Written in Markdown and built with Quarto. AI tools help with code, figures and drafting; each post says what was AI-assisted. Unpublished data is not posted.

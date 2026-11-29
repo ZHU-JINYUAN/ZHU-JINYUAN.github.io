@@ -1,0 +1,73 @@
+---
+title: "L-shaped baffles in a shell-and-tube heat exchanger"
+description: "Undergraduate thesis: CFD comparison of L-shaped and single-segmental baffles. An 80 mm horizontal plate gave the best balance of heat transfer and pressure drop."
+date: 2021-06-01
+categories: [CFD, heat transfer, Fluent, undergraduate]
+image: z-gain.png
+---
+
+## Summary
+
+My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using steady RANS CFD in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published with me as a co-author ([Wan et al., 2023](#citation)).
+
+Main result: with an **80 mm** horizontal plate, the L-shaped baffle lowered the shell-side pressure drop by **11–13 %** and raised the overall performance factor by **12.3–13.7 %** across the three inlet velocities tested.
+
+![Overall-performance gain of the 80 mm L-shaped baffle. Redrawn from the values reported in the paper.](z-gain.png){width=80%}
+
+## My role
+
+For the thesis I built the geometry in SolidWorks and ran the Fluent simulations. The journal version appeared in 2023 with me as a co-author.
+
+## Case setup
+
+| Item | Setting |
+|---|---|
+| Solver | ANSYS Fluent 2020, steady, incompressible, no internal heat source |
+| Turbulence model | Standard *k*–*ε* |
+| Shell side | Liquid water, inlet 20 °C, inlet velocity 1, 3 and 5 m/s |
+| Tube side | Engine oil, inlet 100 °C, inlet velocity 0.5 m/s |
+| Outlets | Pressure outlet, gauge pressure 0 (reference 101 kPa) |
+| Geometry varied | Horizontal-plate length 20, 40, 80, 120, 160 and 200 mm; single-segmental baffle as baseline |
+| Mesh | Unstructured tetrahedra (ANSYS Meshing), mean element quality above 0.82 |
+
+## Mesh independence
+
+Six meshes from 0.42 to 2.59 million cells were compared, using the outlet temperatures of both streams as the check quantity. The 1.35-million-cell mesh was chosen as the trade-off between accuracy and cost.
+
+## Reference solution and error
+
+**None.** The study compares designs against each other in the same CFD setup; it was not checked against experiments or an empirical correlation. Treat the percentages as relative trends, not absolute predictions.
+
+## Performance metric
+
+Overall performance was judged with a *Z* factor that weighs the temperature change against the pressure loss, relative to the baseline baffle:
+
+$$
+Z = \frac{\Delta t / \Delta t_0}{\Delta P / \Delta P_0}
+$$
+
+where $\Delta t$ is the shell-side temperature difference between inlet and outlet and $\Delta P$ is the shell-side pressure loss. Subscript 0 is the single-segmental baffle.
+
+## What I would do differently today
+
+- **Validate the baseline** against a shell-side correlation (Kern or Bell–Delaware) before comparing designs.
+- **Use a standard metric** such as $(j/j_0)/(f/f_0)^{1/3}$ so the result can be compared with other baffle studies.
+- **Report uncertainty**: the mesh study shows how much the outlet temperature still moves between the finest meshes; that spread is the error bar on every percentage above.
+
+## Reproducing the figure
+
+The chart above was redrawn from the numbers in the paper with this script ([`scripts/l_baffle_summary.py`](https://github.com/ZHU-JINYUAN/ZHU-JINYUAN.github.io/blob/main/scripts/l_baffle_summary.py)):
+
+```python
+velocity = ["1 m/s", "3 m/s", "5 m/s"]
+z_gain = [12.3, 12.4, 13.7]   # % increase in Z factor
+ax.bar(velocity, z_gain)
+```
+
+## AI assistance
+
+This page was drafted with AI help from the published paper and my thesis notes, then checked by me. The chart was redrawn by script from published numbers; no figures were copied from the paper.
+
+## Citation {#citation}
+
+Wan P., Yu W., Ma Y., Zhang T., Zhu J. (2023). 换热器内 L 型折流板的优化设计 [Optimization design of L-shaped baffles in heat exchangers]. *Liaoning Chemical Industry*, 52(7), 983–988. [doi:10.14029/j.cnki.issn1004-0935.2023.07.026](https://doi.org/10.14029/j.cnki.issn1004-0935.2023.07.026)
