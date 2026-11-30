@@ -22,15 +22,14 @@ website:
         text: About
     right:
       - icon: github
+        aria-label: GitHub
         href: https://github.com/ZHU-JINYUAN
   page-footer:
     center: "© 2026 Jinyuan Zhu · Built with [Quarto](https://quarto.org)"
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: true
     lightbox: true

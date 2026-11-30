@@ -1,126 +1,143 @@
 ---
-title: "Solvent-modified carbon nitride with SiO2 for photocatalytic RhB degradation and H2 evolution"
-description: "Experimental study: ethanol, DMF or water as solvothermal solvents tune carbon-nitride microstructure. The ethanol route (SiCNE) decolourized 300 mg/L rhodamine B and evolved H2 at 1225.94 μmol/(g·h)."
+title: "The solvent decides the framework: carbon nitride with SiO₂ for dye degradation and H₂"
+description: "Treating the same carbon nitride in ethanol, DMF or water before loading SiO₂ changes which bonds survive. The ethanol route cleared 300 mg/L rhodamine B in 40 min and produced H₂ 6.24 times faster than plain carbon nitride."
 date: 2024-11-26
-categories: [photocatalysis, carbon nitride, SiO2, experimental]
-image: paper-fig-03.png
+categories: [photocatalysis, hydrogen, carbon nitride, experimental]
+image: cover.png
+kicker: "Photocatalysis · Hydrogen"
+short: "Ethanol-treated carbon nitride with SiO₂ cleared 300 mg/L dye and produced H₂ at 1226 μmol/(g·h)."
+featured: true
 ---
 
-## Summary
+::: {.lead-figure .column-body-outset}
+![Fig. 1a (paper). Synthesis routes: the same carbon nitride (CN) treated in ethanol, DMF or water and loaded with SiO~2~ gives SiCNE, SiCND and SiCNH.](paper-fig-01.png)
+:::
 
-This paper asks a structural question rather than a formulation one: when the same carbon nitride (CN) is treated with three different solvothermal solvents and then loaded with SiO~2~, which microstructural feature actually controls photocatalytic performance? Ethanol (EtOH), DMF and deionized water were compared, giving **SiCNE**, **SiCND** and **SiCNH**, with pristine CN and bare SiO~2~ as references. The authors conclude that heptazine-ring integrity and the degree of polymerization matter more than the density of C–C/C=C bonds (Section 3.4).
+::: {.byline}
+**Jinyuan Zhu**, first author · MSc work, Faculty of Maritime and Transportation, Ningbo University · corresponding author Yingying Zhu · my CRediT role: *writing – original draft, investigation, data curation* · published in *Process Safety and Environmental Protection* ([citation](#citation))
+:::
 
-Key numbers, all from the paper:
+```{=html}
+<div class="stats">
+  <div class="stat"><div class="num">99<small> %</small></div><div class="lbl">of 300 mg/L rhodamine B decolourized in 40 min (300 mg SiCNE)</div></div>
+  <div class="stat"><div class="num">1226</div><div class="lbl">μmol/(g·h) H<sub>2</sub> under visible light, Pt co-catalyst</div></div>
+  <div class="stat"><div class="num">6.24<small>×</small></div><div class="lbl">the H<sub>2</sub> rate of plain carbon nitride</div></div>
+  <div class="stat"><div class="num">30.6<small> %</small></div><div class="lbl">TOC removal at 60 min: colour goes faster than carbon</div></div>
+</div>
+```
 
-- **Rhodamine B (RhB), 20 mg/L, 20 mg catalyst:** SiCNE reached approximately **100 %** decolourization in about **40 min**, the fastest of the samples tested (Section 3.2, Fig. 2a).
-- **RhB, 300 mg/L (ultra-high concentration):** **300 mg** of SiCNE gave **99 %** decolourization within **40 min** (Section 3.2, Fig. 2c).
-- **H~2~ evolution rate (visible light, Pt co-catalyst):** SiCNE **1225.94**, SiCND **780.71**, CN **196.37**, SiCNH **86.12** μmol/(g·h), with SiO~2~ negligible (Section 3.2, Fig. 2f). The paper states this is **6.24×** CN and **224×** SiO~2~.
-- **Stability:** SiCNE kept a RhB removal rate above **84.89 %** over five consecutive cycles (Section 3.2, Fig. 2b).
-- **Mineralization:** after 60 min the RhB TOC removal was only **30.55 %** (Section 3.2, Fig. 2d) — decolourization is not complete conversion to CO~2~ and H~2~O.
+::: {.standfirst}
+This paper asks a structural question rather than a formulation one: when the same carbon nitride is treated with three different solvothermal solvents and then loaded with SiO~2~, which microstructural feature actually controls photocatalytic performance? The answer it gives is heptazine-ring integrity and the degree of polymerization, more than the density of C–C/C=C bonds (Section 3.4).
+:::
 
-![Fig. 2a (paper). RhB decolourization under visible light (20 mg catalyst, 20 mg/L RhB).](paper-fig-03.png){width=70%}
+::: {.callout-note collapse="true" appearance="simple"}
+## Where each number comes from
 
-## My role
+- **RhB 20 mg/L, 20 mg catalyst:** SiCNE reached about **100 %** decolourization in about **40 min**, the fastest of the samples (Section 3.2, Fig. 2a).
+- **RhB 300 mg/L:** **300 mg** of SiCNE gave **99 %** decolourization within **40 min** (Section 3.2, Fig. 2c).
+- **H~2~ evolution rate:** SiCNE **1225.94**, SiCND **780.71**, CN **196.37**, SiCNH **86.12** μmol/(g·h), SiO~2~ negligible; the paper states **6.24×** CN and **224×** SiO~2~ (Section 3.2, Fig. 2f).
+- **Stability:** RhB removal stayed above **84.89 %** over five cycles (Section 3.2, Fig. 2b).
+- **Mineralization:** RhB TOC removal **30.55 %** after 60 min (Section 3.2, Fig. 2d).
+:::
 
-**First author.** I did the work while a master's student at the Faculty of Maritime and Transportation, Ningbo University; my supervisor, Yingying Zhu, is the corresponding author.
+## Results
 
-The paper's CRediT statement lists my contribution as: *Writing – original draft, Investigation, Data curation*.
+Figures are reproduced from the published paper; captions are the paper's own, shortened. Each tab follows one part of Sections 3.1–3.5.
 
-## Materials and methods
+::: {.panel-tabset}
 
-The main text states that the synthesis and characterization methods are provided in the Supporting Information (Section 2). The table therefore separates what this PDF reports from what it does not; the missing synthesis parameters are in the SI.
+### Microstructure
+
+Ethanol keeps the tri-*s*-triazine framework intact, with a moderate number of carbon vacancies and a higher degree of polymerization; DMF creates abundant carbon vacancies but fragments the framework and lowers the SiO~2~ content; water gives fewer vacancies and a similarly fragmented framework (Sections 3.1 and 3.4). XRD shows the CN (100) and (002) peaks at about **12.9°** and **27.6°**, plus an amorphous SiO~2~ hump near **21.8°**, and EPR ranks DMF > EtOH > H~2~O for carbon-vacancy generation (Section 3.1).
+
+![Fig. 1b–d (paper). XRD, FTIR and ^1^H NMR patterns of CN, SiCNE, SiCND and SiCNH.](paper-fig-02.png)
+
+### Dye degradation
+
+At 20 mg/L the ethanol sample is clearly the fastest: SiCNE reaches ≈100 % decolourization by 40 min, while CN and SiCNH still hold a visible fraction of the dye at 60 min. Five-cycle reuse costs SiCNE little — its removal stays above **84.89 %** — but SiCND and SiCNH fade faster than CN, which the authors attribute to their fragmented heptazine units. For 300 mg/L RhB, **300 mg** of catalyst reaches 99 % in 40 min.
+
+::: {layout-ncol=2}
+![Fig. 2a (paper). RhB decolourization (20 mg catalyst, 20 mg/L RhB).](paper-fig-03.png)
+
+![Fig. 2b (paper). Repeatability over five cycles.](paper-fig-04.png)
+:::
+
+::: {layout-ncol=2}
+![Fig. 2c (paper). Time for different SiCNE dosages to decolourize 99 % of 300 mg/L RhB.](paper-fig-05.png)
+
+![Fig. 2d (paper). TOC test (RhB TOC 210 mg/L, real wastewater TOC 204 mg/L).](paper-fig-06.png)
+:::
+
+### Hydrogen
+
+Photocatalytic H~2~ evolution with a Pt co-catalyst rises linearly over 240 min for SiCNE, SiCNH, SiCND and CN, and is negligible for SiO~2~ (Fig. 2e). SiCNE ends at **1225.94** μmol/(g·h), against **780.71** for SiCND and **196.37** for plain CN (Fig. 2f).
+
+![Fig. 2e–f (paper). Photocatalytic H~2~ evolution and the corresponding rate.](paper-fig-07.png)
+
+### Mechanism
+
+Radical trapping puts the reaction on electrons and superoxide: the ·O~2~^−^ scavenger BQ cuts decolourization sharply, the ·OH scavenger AIP barely changes it, and the h^+^ scavenger EDTA-Na~2~ raises the 10-minute decolourization to **97 %** by suppressing e^−^/h^+^ recombination (Section 3.2). The DMPO–·O~2~^−^ signal of SiCNE is stronger than that of CN.
+
+![Fig. 2h–i (paper). Free-radical trapping and DMPO–·O~2~^−^ ESR spectra of CN and SiCNE.](paper-fig-08.png)
+
+LC–MS intermediates support a tentative route: RhB (m/z 443) → m/z 415, then N-de-ethylation through m/z 387, 359 and 331, chromophore cleavage to m/z 248/226/207, ring opening to organic acids such as phthalic acid (m/z 167), and finally CO~2~ and H~2~O (Section 3.3).
+
+![Fig. 3 (paper). Possible pathway for RhB degradation over SiCNE.](paper-fig-09.png)
+
+### Charge & bands
+
+SiCNE has the lowest PL intensity, the smallest EIS semicircle and the highest photocurrent, consistent with faster carrier separation (Section 3.4). Fluorescence lifetimes are **5.2815** (CN), **5.3096** (SiCNH), **5.7000** (SiCND) and **5.3065 ns** (SiCNE); SiCND, not SiCNE, has the longest. VB-XPS gives E~VB~ of **2.15, 2.06, 2.36 and 2.60 eV** for SiCNE, SiCND, SiCNH and CN; SiCNE's gap is **0.51 eV** narrower than CN's, and E~CB~ values are **−0.89, −1.04, −0.97 and −0.95 V**.
+
+![Fig. 4a–c (paper). PL, time-resolved fluorescence and EIS.](paper-fig-10.png)
+
+![Fig. 4d–f (paper). Photocurrent, VB-XPS and energy-band schematic.](paper-fig-11.png)
+
+DFT gives a band gap of **1.891 eV** for CN and **1.632 eV** for SiCN, with a higher density of states below the Fermi level for SiCN, attributed to SiO~2~-derived states (Section 3.5).
+
+![Fig. 5 (paper). Molecular models, DOS and band structures of CN and SiCN.](paper-fig-12.png)
+
+:::
+
+*Figures reproduced from Zhu et al. (2025) with acknowledgement; © 2024 Institution of Chemical Engineers, published by Elsevier.*
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Materials and methods (as reported)
+
+The main text points to the Supporting Information for synthesis and characterization details (Section 2). This table lists only what the published article states.
 
 | Item | Condition (as reported) |
 |---|---|
 | Synthesis route | One-step solvothermal treatment of CN in a solvent, with SiO~2~ loaded onto CN; products labelled SiCNX (X = E, D, H) (Sections 1 and 3.1) |
 | Solvent screen | Ethanol → **SiCNE**; DMF → **SiCND**; deionized water → **SiCNH** |
-| Precursor, temperature, dwell time, SiO~2~ loading | Not given in the main text — stated to be in the Supporting Information (Section 2) |
+| Precursor, temperature, dwell time, SiO~2~ loading | In the Supporting Information (Section 2) |
 | Structure characterization | XRD, FTIR, solid-state ^1^H and ^13^C NMR, EPR, XPS (C 1s, N 1s, O 1s, Si 2p); SEM/TEM and elemental mapping in Figs. S3–S7 |
 | Photoelectrochemical characterization | PL (380 nm excitation), time-resolved PL, EIS, transient photocurrent, VB-XPS, Mott–Schottky; DFT density of states and band structure |
 | RhB degradation, standard run | **20 mg/L** RhB in **100 mL** water, **20 mg** catalyst, visible light, up to **60 min** (Section 3.2, Fig. 2a) |
-| RhB degradation, high concentration | **300 mg/L** RhB, catalyst dosage varied; **300 mg** gave 99 % decolourization within **40 min** (Section 3.2, Fig. 2c) |
-| H~2~ evolution | Visible light (**λ > 400 nm**), Pt co-catalyst, **240 min** irradiation; rates in μmol/(g·h) (Section 3.2, Fig. 2e–f) |
-| Radical trapping | **0.1 mol** each of EDTA-Na~2~ (h^+^), AIP (·OH) and BQ (·O~2~^−^) added to the RhB solution (Section 3.2, Fig. 2h) |
-| Real wastewater | Dyeing-factory effluent, initial TOC **612 mg/L**, diluted threefold before reaction; TOC of the tested real wastewater **204 mg/L** (Section 3.2, Fig. 2d) |
-| Light source (lamp type, power, intensity) | Not stated in the main text beyond "visible light" and "simulated sunlight" |
+| RhB degradation, high concentration | **300 mg/L** RhB, catalyst dosage varied; **300 mg** gave 99 % within **40 min** (Section 3.2, Fig. 2c) |
+| H~2~ evolution | Visible light (**λ > 400 nm**), Pt co-catalyst, **240 min** irradiation (Section 3.2, Fig. 2e–f) |
+| Radical trapping | **0.1 mol** each of EDTA-Na~2~ (h^+^), AIP (·OH) and BQ (·O~2~^−^) (Section 3.2, Fig. 2h) |
+| Real wastewater | Dyeing-factory effluent, initial TOC **612 mg/L**, diluted threefold; tested TOC **204 mg/L** (Section 3.2, Fig. 2d) |
+| Light source | "Visible light" and "simulated sunlight"; lamp details in the Supporting Information |
+:::
 
 ## Reference and error {#reference-and-error}
 
-**Reference samples.** Pristine **CN** and bare **SiO~2~** are the two baselines throughout; the ethanol-modified CN without SiO~2~ (**CNE**) is an additional control for the effect of the SiO~2~ loading (Fig. S8).
+**References.** Pristine **CN** and bare **SiO~2~** are the two baselines throughout; ethanol-modified CN without SiO~2~ (**CNE**) isolates the effect of the SiO~2~ loading (Fig. S8).
 
-**Replication.** The only repeated experiments reported are the **five consecutive cycling runs** for RhB degradation and H~2~ evolution (Fig. 2b, 2g). The paper reports **no replicate degradation runs, no standard deviations and no error bars**; each curve and bar in Figs. 2–4 is a single reported value. **The paper does not report errors.**
-
-One caveat is worth stating plainly: decolourization (≈100 %) and mineralization (TOC removal **30.55 %** at 60 min) differ by a wide margin, so decolourization alone overstates the degradation performance.
-
-## Results from the paper
-
-Figures are reproduced from the published paper; captions are the paper's own, shortened. The discussion follows the paper's Sections 3.1–3.5.
-
-### Microstructure: the solvent rewrites the framework
-
-Ethanol keeps the tri-*s*-triazine framework intact, with a moderate number of carbon vacancies and a higher degree of polymerization; DMF creates abundant carbon vacancies but fragments the framework and lowers the SiO~2~ content; water gives fewer vacancies and a similarly fragmented framework (Sections 3.1 and 3.4). XRD shows the CN (100) and (002) peaks at about **12.9°** and **27.6°**, plus an amorphous SiO~2~ hump near **21.8°**, and EPR ranks DMF > EtOH > H~2~O for carbon-vacancy generation (for the vacancy trend, Section 3.1).
-
-![Fig. 1a (paper). The detailed synthesis diagrams of SiCNE.](paper-fig-01.png){width=100%}
-
-![Fig. 1b–d (paper). XRD patterns, FTIR patterns and ^1^H NMR patterns of CN, SiCNE, SiCND and SiCNH.](paper-fig-02.png){width=100%}
-
-### Photocatalytic performance
-
-At 20 mg/L the ethanol sample is clearly the fastest: SiCNE reaches ≈100 % decolourization by 40 min, while CN and SiCNH still hold a visible fraction of the dye at 60 min (Fig. 2a). Five-cycle reuse costs SiCNE little — its removal rate stays above **84.89 %** — but SiCND and SiCNH fade faster than CN, which the authors attribute to their fragmented heptazine units (Fig. 2b). For 300 mg/L RhB, **300 mg** of catalyst reaches 99 % decolourization in 40 min (Fig. 2c).
-
-Photocatalytic H~2~ evolution with a Pt co-catalyst rises linearly over 240 min for SiCNE, SiCNH, SiCND and CN, and is negligible for SiO~2~ (Fig. 2e); the end-point rates are those listed in the Summary (Fig. 2f).
-
-Radical trapping puts the reaction on electrons and superoxide: adding the ·O~2~^−^ scavenger BQ cuts the decolourization sharply, the ·OH scavenger AIP barely changes it, and the h^+^ scavenger EDTA-Na~2~ raises the 10-minute decolourization to **97 %** by suppressing e^−^/h^+^ recombination (values in Fig. 2h, Section 3.2). The DMPO–·O~2~^−^ signal of SiCNE is stronger than that of CN (Fig. 2i).
-
-::: {layout-ncol=3}
-![Fig. 2b (paper). RhB decolourization repeatability test.](paper-fig-04.png){width=100%}
-![Fig. 2c (paper). Time for different SiCNE dosages to decolourize 99 % of 300 mg/L RhB.](paper-fig-05.png){width=100%}
-![Fig. 2d (paper). TOC test (RhB TOC 210 mg/L, real wastewater TOC 204 mg/L).](paper-fig-06.png){width=100%}
-:::
-
-::: {layout-ncol=2}
-![Fig. 2e–f (paper). Photocatalytic H~2~ evolution and the corresponding rate.](paper-fig-07.png){width=100%}
-![Fig. 2h–i (paper). Free-radical trapping and DMPO–·O~2~^−^ ESR spectra of CN and SiCNE.](paper-fig-08.png){width=100%}
-:::
-
-### Degradation pathway
-
-LC–MS intermediates (Fig. S9) support a tentative route: attack on RhB (m/z 443) gives m/z 415, then sequential N-de-ethylation through m/z 387, 359 and 331, chromophore cleavage to m/z 248/226/207, ring opening to organic acids such as phthalic acid (m/z 167), and finally CO~2~ and H~2~O (Section 3.3).
-
-![Fig. 3 (paper). The possible pathway for the photocatalytic degradation of RhB over SiCNE.](paper-fig-09.png){width=100%}
-
-### Charge separation and band structure
-
-SiCNE has the lowest PL intensity, the smallest EIS semicircle and the highest photocurrent, consistent with faster carrier separation (Section 3.4). Fluorescence lifetimes are **5.2815** (CN), **5.3096** (SiCNH), **5.7000** (SiCND) and **5.3065 ns** (SiCNE) — note that SiCND, not SiCNE, has the longest lifetime. VB-XPS gives E~VB~ of **2.15, 2.06, 2.36 and 2.60 eV** for SiCNE, SiCND, SiCNH and CN, and the derived band gaps make SiCNE's gap **0.51 eV** narrower than CN's; E~CB~ values are **−0.89, −1.04, −0.97 and −0.95 V** (Section 3.4).
-
-![Fig. 4a–c (paper). PL pattern, time-resolved fluorescence pattern and EIS plots.](paper-fig-10.png){width=100%}
-
-![Fig. 4d–f (paper). Photocurrent response, VB-XPS pattern and the schematic energy-band structure.](paper-fig-11.png){width=100%}
-
-### DFT support
-
-DFT gives a band gap of **1.891 eV** for CN and **1.632 eV** for SiCN, plus a higher density of states below the Fermi level for SiCN, attributed to the SiO~2~-derived states (Section 3.5).
-
-![Fig. 5 (paper). Molecular model, DOS plots and band structures of CN and SiCN.](paper-fig-12.png){width=100%}
-
-Figures reproduced from Zhu et al. (2025) with acknowledgement; © 2024 Institution of Chemical Engineers, published by Elsevier.
+**Error.** The only repeated experiments are the five cycling runs for RhB degradation and H~2~ evolution (Fig. 2b, 2g). The paper reports no replicate runs, standard deviations or error bars. Decolourization (≈100 %) and mineralization (TOC removal **30.55 %** at 60 min) also differ widely, so decolourization alone overstates degradation.
 
 ## What I would do differently today
 
-- **Report replicates and uncertainty.** Every performance number here is a single run with no error bars. The large differences between SiCNE and SiCND (**1225.94** vs **780.71** μmol/(g·h)) would easily survive proper error bars, but the fine ones — the four fluorescence lifetimes span only **5.2815–5.7000 ns** — would not. Triplicate runs with stated standard deviations should be the minimum.
+- **Report replicates and uncertainty.** The large gap between SiCNE and SiCND (**1225.94** vs **780.71** μmol/(g·h)) would survive error bars; the fluorescence lifetimes, which span only **5.2815–5.7000 ns**, might not. Triplicate runs with standard deviations should be the minimum.
 - **State the light source in the main text** (lamp type, spectrum, power, working distance) instead of only in the SI.
-- **Report decolourization and mineralization side by side** for every sample, not only SiCNE. The 30.55 % TOC removal at 60 min against ≈100 % decolourization is the most important caveat in this work, and pairing a TOC curve with each colour curve would make the comparison honest.
-
-## AI assistance
-
-This page was drafted by AI from the published paper (text under `sources/2025-solvent-cn-sio2/`), including the summary, the methods table and the critical notes. The figures were cropped from the PDF by script and are reproduced with acknowledgement. I checked the text and the figure selection against the paper; all numbers above are quoted from it.
-
-## Full text
-
-The published version is available from the publisher via the DOI link below.
-
-[doi:10.1016/j.psep.2024.11.090](https://doi.org/10.1016/j.psep.2024.11.090)
+- **Report decolourization and mineralization side by side** for every sample, not only SiCNE.
 
 ## Citation {#citation}
 
+::: {.cite-box}
 Zhu J., Li J., Wang D., Chen L., Ren Y., Chen G., Zhu Y. (2025). Solvent-modified carbon nitride integrated with SiO~2~ for enhanced photocatalytic activity: Microstructural modification and catalytic mechanisms. *Process Safety and Environmental Protection*, 193, 793–801. [doi:10.1016/j.psep.2024.11.090](https://doi.org/10.1016/j.psep.2024.11.090)
+
+**Full text** is available from the publisher via the DOI link.
+
+**AI assistance.** This page was drafted by AI from the published paper; the figures were cropped from the PDF by script and are reproduced with acknowledgement. I checked the text and the figure selection against the paper; all numbers are quoted from it.
+:::

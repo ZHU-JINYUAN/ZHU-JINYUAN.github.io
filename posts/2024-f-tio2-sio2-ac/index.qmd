@@ -1,125 +1,141 @@
 ---
-title: "F-TiO2/SiO2/activated carbon: adsorption and photocatalytic degradation of RhB and MO"
-description: "Experimental study: a fluorine-doped TiO2/SiO2/activated-carbon ternary photocatalyst made by one-pot hydrothermal synthesis. It removed 99.7 % of rhodamine B and 97.3 % of methyl orange in 70 min, and 92.1 % of the COD of a real dyeing wastewater in 300 min."
+title: "One pot, two jobs: an F-TiO₂/SiO₂/carbon catalyst that adsorbs dyes then degrades them"
+description: "A one-pot hydrothermal route co-doped TiO₂ with fluorine and combined it with SiO₂ on activated carbon. The ternary F-TiO₂/SiO₂/AC catalyst removed 99.7 % of rhodamine B and 97.3 % of methyl orange in 70 min, and cut the COD of real dyeing wastewater by 92.1 % in 300 min."
 date: 2024-04-07
 categories: [photocatalysis, materials, TiO2, experimental]
-image: paper-fig-04.png
+image: cover.png
+kicker: "Photocatalysis"
+short: "A one-pot F-TiO₂/SiO₂/activated-carbon catalyst removed 99.7 % of rhodamine B and 97.3 % of methyl orange in 70 min."
 ---
 
-## Summary
+::: {.lead-figure .column-body-outset}
+![Fig. 6 (paper). Degradation mechanism of RhB and MO over F-TiO~2~/SiO~2~/AC: N–C bond cleavage, chromophore splitting and ring opening to organic acids before mineralisation.](paper-fig-06.png)
+:::
 
-This paper reports a ternary photocatalyst, **F-TiO2/SiO2/AC**, built on activated carbon (AC). TiO2 was co-doped with fluorine and combined with SiO2 in a **one-pot hydrothermal** synthesis. The idea is that F doping creates Ti3+ sites and oxygen vacancies, SiO2 provides Ti–O–Si bonds and surface hydroxyl groups, and the AC support supplies Ti–O–C bonds and a porous, adsorbing surface. Together these are meant to slow electron–hole recombination and to keep the dye close to the catalyst.
+::: {.byline}
+**Jinyuan Zhu**, first author · MSc work, Faculty of Maritime and Transportation, Ningbo University · corresponding author Yingying Zhu · my CRediT role: *Writing – original draft, Investigation, Data curation* · published in *Materials Research Bulletin* ([citation](#citation))
+:::
 
-The material was tested on two model dyes, **rhodamine B (RhB)** and **methyl orange (MO)**, against three control composites (TiO2/AC, F-TiO2/AC, TiO2/SiO2/AC), plus pure AC and pure TiO2.
+```{=html}
+<div class="stats">
+  <div class="stat"><div class="num">99.7<small> %</small></div><div class="lbl">rhodamine B removed in 70 min under visible light (Table 3)</div></div>
+  <div class="stat"><div class="num">97.3<small> %</small></div><div class="lbl">methyl orange removed in the same 70 min run (Table 4)</div></div>
+  <div class="stat"><div class="num">215.63<small> mg/g</small></div><div class="lbl">maximum RhB adsorption capacity, against literature adsorbents (Table 1)</div></div>
+  <div class="stat"><div class="num">92.1<small> %</small></div><div class="lbl">COD removed from real dyeing wastewater in 300 min (§3.7)</div></div>
+</div>
+```
 
-Key numbers (all from the paper):
+::: {.standfirst}
+Can one material both capture a dye and mineralize it, without the usual trade-off between adsorption capacity and charge separation? This paper builds the answer into a single one-pot synthesis: fluorine doping creates Ti^3+^ sites and oxygen vacancies in TiO~2~, SiO~2~ adds Ti–O–Si bonds and surface hydroxyls, and activated carbon supplies Ti–O–C bonds plus a porous adsorbing surface. The ternary F-TiO~2~/SiO~2~/AC composite beat every control on both dyes, kept working over five cycles, and removed 92.1 % of the COD of a real dyeing effluent.
+:::
 
-| Result | Value | Where |
-|---|---|---|
-| RhB removal after 70 min photocatalysis | **99.7 %** | Table 3 |
-| MO removal after 70 min photocatalysis | **97.3 %** | Table 4 |
-| Same test, TiO2/AC control | 93.1 % (RhB), 72.9 % (MO) | Tables 3, 4 |
-| Maximum adsorption capacity | **215.63 mg/g** (RhB), **143.68 mg/g** (MO) | Table 1 |
-| Langmuir fit quality | R² = 0.998 (RhB), 0.999 (MO) | §3.2.1 |
-| COD removal, real dyeing wastewater, 300 min | **92.1 %** (7.9 % of initial COD left) | §3.7, Abstract |
-| Removal after five cycles | 82.6 % (RhB), 79.2 % (MO) | §3.5 |
+::: {.callout-note collapse="true" appearance="simple"}
+## Where each number comes from
 
-## My role
+- **99.7 % RhB, 97.3 % MO after 70 min:** the ternary composite, against **97.9 %** (F-TiO~2~/AC), **92.1 %** (TiO~2~/SiO~2~/AC) and **93.1 %** (TiO~2~/AC) for RhB, and **86.8 %**, **67.2 %** and **72.9 %** for MO (Tables 3 and 4).
+- **215.63 mg/g RhB and 143.68 mg/g MO:** maximum adsorption capacities, compared with literature adsorbents in Table 1.
+- **92.1 % COD removal in 300 min:** real dyeing wastewater, initial COD **1836 mg/L** diluted tenfold; dark adsorption alone removes **47.7 %**, and only **7.9 %** of the original COD is left after **300 min** (§3.7, Fig. 8).
+- **Isotherms and kinetics:** Langmuir R² = **0.998** (RhB) and **0.999** (MO); equilibrium capacities **156.62** and **120.90 mg/g**; initial adsorption rates **20.12** and **54.53 mg/g·min** (§3.2.1–3.2.2, Table 2).
+- **Band gap and absorption:** **2.70 eV** for F-TiO~2~/SiO~2~/AC and **2.85 eV** for TiO~2~/AC, absorption maximum red-shifted from **433** to **482 nm** (§3.1.5, Fig. 2a, b).
+- **Radical scavenging:** pBQ **82.4 %**, IPA **76.8 %**, KBrO~3~ **89.5 %**, EDTA-Na~2~ **86.8 %** remaining degradation (§3.4.1, Fig. 5a).
+- **Recycling:** over five cycles RhB falls from **99.7 %** to **82.6 %** and MO from **97.2 %** to **79.2 %** (§3.5, Fig. 5d).
+:::
 
-**First author.**
+## Results
 
-Per the paper's CRediT statement, my contribution was *Writing – original draft, Investigation, Data curation*. Yingying Zhu is the corresponding author. The work was done while I was a master's student at the Faculty of Maritime and Transportation, Ningbo University.
+Figures are reproduced from the published paper; captions are the paper's own, shortened. Each tab follows one part of Sections 3.1–3.7.
 
-## Materials and methods
+::: {.panel-tabset}
 
-The main text says only "Please see Supporting Information for specific materials and methods" (§2). The table below therefore lists what the paper itself states; where a condition is only in the Supporting Information, it is marked as not reported in the main text.
+### Structure
 
-| Item | Setting |
-|---|---|
-| Material | F-TiO2/SiO2/AC ternary hybrid on activated carbon |
-| Controls | TiO2/AC, F-TiO2/AC, TiO2/SiO2/AC, plus pure AC and pure TiO2 |
-| Synthesis route | One-pot hydrothermal ("facile"); precursor amounts, temperature and time are in the Supporting Information, not in the main text |
-| F and Si sources | Not stated in the main text (Supporting Information) |
-| Structure / composition | XRD (anatase TiO2, PDF #99–0008; AC, PDF #26–1080; TiF3, PDF #35–0983), XPS (C 1s, Ti 2p, O 1s, F 1s, Si 2p), FT-IR, N2 adsorption–desorption (BET, type IV isotherms) |
-| Optical / electrochemical | UV–vis DRS and Tauc plots; PL (320 nm excitation); EIS; transient photocurrent (i–t) under on/off illumination |
-| Morphology | SEM and EDS mapping |
-| Pollutants | Rhodamine B (RhB, cationic) and methyl orange (MO, anionic), aqueous |
-| Dye concentration | 10, 15, 20 and 25 mg/L in the concentration series (Fig. 4e, f); the value used for the four-sample comparison in Fig. 4a–d is not stated in the main text (Table 5 gives a combined dosage/concentration entry that is ambiguous) |
-| Catalyst dosage | Not stated in the main text for the dye tests; **100 mg per 100 mL** for the real-wastewater test (§3.7) |
-| Light source | Visible light; lamp type and power are not stated in the main text (Supporting Information) |
-| Dark adsorption | 1 h to reach adsorption equilibrium before irradiation (§3.3) |
-| Photocatalysis time | 70 min for the dye tests (Tables 3, 4); 300 min for the real wastewater (Fig. 8) |
-| Analytics | C/C0 from UV–vis; COD by the potassium dichromate method at 600 nm; LC-MS for intermediates; ESR with DMPO for ·OH and ·O2− |
-| Radical scavengers | Isopropanol (IPA), p-benzoquinone (pBQ), KBrO3, EDTA-Na2 (§3.4.1) |
-| Real wastewater | Light purple dyeing wastewater (Juxin Dyeing & Finishing Co., Yiwu, Zhejiang); COD 1836 mg/L, pH 8.55, adjusted to pH 7 with glacial acetic acid, filtered and diluted tenfold |
+XRD shows anatase TiO~2~ (PDF #99–0008) in all four composites plus the activated-carbon peak at **26.6°**, with a broad feature near **43°** from disordered carbon planes and TiF~3~ (PDF #35–0983); no sharp SiO~2~ reflections appear, which the authors read as amorphous, well-dispersed silica (Fig. 1a). XPS adds F 1s and Si 2p (**104.3 eV**) to the Ti/O/C survey and shows the Ti 2p shift assigned to Ti–F and Ti–O–Si bonding (Fig. 1b–g). FT-IR carries the corresponding bonds — Si–O–Si, Si–O–Ti and Ti–F at **1121, 975 and 753 cm^−1^** — on top of the hydroxyl and carboxylate bands shared by all samples (Fig. 1h). Nitrogen adsorption gives type IV isotherms with both micropores and mesopores; AC has the largest surface area and pore volume, and loading TiO~2~ fills part of that porosity (Fig. 1i, Table S4 in the Supporting Information).
 
-This is a bench-scale experiment, not a simulation: there is no mesh or numerical grid to report, and "conditions" above means the synthesis and test protocol.
-
-## Reference and error
-
-**Reference sample:** the comparison is internal. The same protocol was run on TiO2/AC, F-TiO2/AC and TiO2/SiO2/AC, with pure AC and pure TiO2 as the two end members. There is no certified reference material and no cross-laboratory check. TiO2-P25 appears only as a literature value for the optical absorption edge (415 nm), not as a photocatalytic benchmark run in this work.
-
-**Mesh:** not applicable — this is a bench experiment, so there is no grid or discretisation error to report.
-
-**Error — not reported in the paper (论文未报告).** There is no replicate count, no standard deviation or error bar, and the figures show a single data point per condition. Reproducibility is claimed only qualitatively (§3.1.5, "consistent reproducibility across multiple light on/off cycles" for the photocurrent). Since no quantitative uncertainty is given, differences of a few percent between samples should not be over-interpreted.
-
-## Results from the paper
-
-Figures are reproduced from the published paper; the captions are shortened versions of the original figure captions. Acknowledgement for all figures is given at the end of this section.
-
-### Structure and composition
-
-![Fig. 1 (paper). XRD, XPS, FT-IR and N2 adsorption–desorption characterisation.](paper-fig-01.png){width=100%}
-
-![Fig. 2 (paper). Optical, photoelectrochemical and SEM/EDS characterisation.](paper-fig-02.png){width=100%}
-
-The XRD patterns are anatase TiO2 plus the AC carbon peak at 26.6°, with no sharp SiO2 peaks, which the authors read as amorphous, well-dispersed silica. XPS adds F 1s and Si 2p signals (Si 2p at 104.3 eV) and shows the Ti 2p shift that the authors attribute to Ti–F and Ti–O–Si bonding. EDS gives C 89.69 %, O 7.70 %, F 1.51 %, Si 0.47 % and Ti 0.64 % (§3.1.6).
-
-The optical data are the main mechanistic evidence. The absorption maximum red-shifts from **433 to 482 nm** on modification (Fig. 2a), and the Tauc plots in Fig. 2b put F-TiO2/SiO2/AC at **2.70 eV** and TiO2/AC at 2.85 eV. Both values are below the 3.2 eV quoted for pristine TiO2, and both samples absorb further into the visible than TiO2-P25 (415 nm). PL intensity drops by about **88 %** from TiO2 to TiO2/AC and by a further **23 %** for the F/SiO2 sample, and the EIS semicircle and the photocurrent response point to the same ranking.
+![Fig. 1 (paper). XRD, XPS, FT-IR and N~2~ adsorption–desorption characterisation.](paper-fig-01.png)
 
 ### Adsorption
 
-![Fig. 3 (paper). Langmuir isotherms and pseudo-second-order adsorption kinetics for RhB and MO.](paper-fig-03.png){width=100%}
+![Fig. 3 (paper). Langmuir isotherms and pseudo-second-order kinetics for RhB and MO adsorption.](paper-fig-03.png)
 
-Langmuir fits the adsorption data best (R² = 0.998 for RhB, 0.999 for MO), and the pseudo-second-order model fits the kinetics best, which the authors read as chemisorption-dominated uptake. The experimental equilibrium capacities are 156.62 mg/g (RhB) and 120.90 mg/g (MO), and the initial adsorption rate is higher for MO (54.53 mg/g·min) than for RhB (20.12 mg/g·min) (Table 2).
+Langmuir fits best (R² = **0.998** for RhB, **0.999** for MO) and the pseudo-second-order model fits the kinetics, which the authors read as chemisorption-dominated uptake. Experimental equilibrium capacities are **156.62 mg/g** for RhB and **120.90 mg/g** for MO, and the initial adsorption rate is higher for the anionic dye, **54.53** versus **20.12 mg/g·min**, which the authors attribute to the positively charged TiO~2~ surface under acidity (Table 2). The dimensionless R~L~ values (**0.060–0.137** for RhB, **0.049–0.114** for MO) fall between 0 and 1, i.e. favourable adsorption.
 
-### Photodegradation
+### Light and charge
 
-![Fig. 4 (paper). Photodegradation kinetics and the concentration series for RhB and MO.](paper-fig-04.png){width=100%}
+![Fig. 2 (paper). Optical, photoelectrochemical and SEM/EDS characterisation.](paper-fig-02.png)
 
-After 70 min under visible light the F-TiO2/SiO2/AC sample reaches 99.7 % RhB and 97.3 % MO removal, against 93.1 % and 72.9 % for TiO2/AC (Tables 3, 4). Adding F alone (F-TiO2/AC) gives 97.9 % and 86.8 %; adding SiO2 alone (TiO2/SiO2/AC) gives 92.1 % and 67.2 %, which is *worse* than TiO2/AC for MO. The concentration series (Fig. 4e, f) shows dark adsorption removing 52.91–83.44 % of RhB and 70.80–88.61 % of MO, with the photocatalytic step doing the rest, and performance falling as the initial concentration rises from 10 to 25 mg/L.
+The absorption maximum red-shifts from **433 to 482 nm** and the Tauc plots put F-TiO~2~/SiO~2~/AC at **2.70 eV** against **2.85 eV** for TiO~2~/AC, both below the **3.2 eV** of pristine TiO~2~ and further into the visible than TiO~2~-P25 (**415 nm**) (Fig. 2a, b). PL intensity drops by about **88 %** from TiO~2~ to TiO~2~/AC and by a further **23 %** for the F/SiO~2~ sample; the EIS semicircle is smallest and the photocurrent highest for the ternary composite (Fig. 2c–e). SEM shows the porous AC surface partly filled by TiO~2~ particles, and EDS gives C **89.69 %**, O **7.70 %**, F **1.51 %**, Si **0.47 %** and Ti **0.64 %** (Fig. 2f–i, §3.1.6).
 
-### Mechanism, stability and real wastewater
+### Dye degradation
 
-::: {layout-ncol=3}
-![Fig. 5 (paper). Radical scavenging, ESR spectra and five-cycle recyclability.](paper-fig-05.png){width=100%}
-![Fig. 6 (paper). Proposed degradation pathways for MO and RhB from LC-MS.](paper-fig-06.png){width=100%}
-![Fig. 7 (paper). Post-adsorption and post-degradation SEM, XRD and FT-IR.](paper-fig-07.png){width=100%}
+After **70 min** under visible light the ternary composite reaches **99.7 %** RhB and **97.3 %** MO removal, against **93.1 %** and **72.9 %** for TiO~2~/AC. Adding F alone gives **97.9 %** and **86.8 %**; adding SiO~2~ alone gives **92.1 %** and **67.2 %**, worse than TiO~2~/AC for MO — traced by the authors to reduced charge separation (Tables 3, 4). In the concentration series, dark adsorption removes **52.91–83.44 %** of RhB and **70.80–88.61 %** of MO, and removal falls as the initial concentration rises from **10 to 25 mg/L** because higher dye loading blocks light and occupies active sites.
+
+![Fig. 4 (paper). Photodegradation of RhB and MO over the four composites (a, b) with the corresponding kinetic fits (c, d), and the concentration series (e, f).](paper-fig-04.png)
+
+### Mechanism, reuse and real wastewater
+
+![Fig. 5 (paper). Scavenger effects (a), DMPO–ESR spectra for ·O~2~^−^ (b) and ·OH (c), and recyclability over five cycles (d).](paper-fig-05.png)
+
+Scavenging leaves **82.4 %** (pBQ), **76.8 %** (IPA), **89.5 %** (KBrO~3~) and **86.8 %** (EDTA-Na~2~) degradation, so ·O~2~^−^, ·OH, e^−^ and h^+^ all matter, with the two radicals dominant; DMPO–ESR confirms both under illumination, with stronger signals on the ternary sample. Over five cycles RhB falls from **99.7 %** to **82.6 %** and MO from **97.2 %** to **79.2 %**, attributed to TiO~2~ loss/leaching and to intermediates occupying active sites.
+
+LC–MS puts the two dyes on parallel routes (lead figure above): MO at m/z **304** and RhB at m/z **443** lose their N–C bonds first (m/z **290/276** and **387/331**), then split their chromophores into aromatic fragments, open the rings to organic acids, and finally mineralize to CO~2~ and H~2~O.
+
+Post-use characterisation shows unchanged XRD peaks and largely unchanged surface groups, with pollutant visible by SEM after adsorption and mostly gone after degradation (Fig. 7).
+
+::: {layout-ncol=2}
+![Fig. 7 (paper). SEM, XRD and FT-IR of the post-adsorption and post-degradation samples.](paper-fig-07.png)
+
+![Fig. 8 (paper). COD removal from real dyeing wastewater.](paper-fig-08.png)
 :::
 
-Scavenging with pBQ, IPA, KBrO3 and EDTA-Na2 leaves 82.4 %, 76.8 %, 89.5 % and 86.8 % degradation respectively, so all four species (·O2−, ·OH, e− and h+) matter, with ·O2− and ·OH the most influential. ESR with DMPO confirms both radicals under illumination. Over five cycles the RhB removal falls from 99.7 % to 82.6 % and the MO removal from 97.2 % to 79.2 %, which the authors attribute to TiO2 loss/leaching and to intermediates blocking active sites. The post-use characterisation shows the same phase and largely the same surface groups, with pollutant still visible by SEM after adsorption and largely gone after degradation.
+In the real effluent (initial COD **1836 mg/L**, pH **8.55**, adjusted to pH **7**, filtered and diluted tenfold, **100 mg** catalyst in **100 mL**), dark adsorption alone removes **47.7 %** of the COD and after **300 min** only **7.9 %** remains, measured by the potassium dichromate method at **600 nm** (§3.7).
 
-![Fig. 8 (paper). COD removal from real dyeing wastewater.](paper-fig-08.png){width=80%}
-
-In the real wastewater (initial COD 1836 mg/L, diluted tenfold, 100 mg catalyst in 100 mL), dark adsorption alone removes 47.7 % of the COD, and after 300 min only **7.9 %** of the original COD remains (§3.7).
+:::
 
 *Figures reproduced from Zhu et al. (2024) with acknowledgement; © 2024 Elsevier Ltd.*
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Materials and methods (as reported)
+
+The main text says only "Please see Supporting Information for specific materials and methods" (§2). This table lists what the published article itself states.
+
+| Item | Condition (as reported) |
+|---|---|
+| Material | F-TiO~2~/SiO~2~/AC ternary hybrid on activated carbon, one-pot hydrothermal synthesis |
+| Controls | TiO~2~/AC, F-TiO~2~/AC, TiO~2~/SiO~2~/AC, plus pure AC and pure TiO~2~ |
+| Precursor amounts, F and Si sources, temperature, dwell time | Not in the main text (Supporting Information) |
+| Structure / composition | XRD (anatase TiO~2~, PDF #99–0008; AC, PDF #26–1080; TiF~3~, PDF #35–0983), XPS (C 1s, Ti 2p, O 1s, F 1s, Si 2p), FT-IR, N~2~ adsorption–desorption (BET) |
+| Optical / electrochemical | UV–vis DRS and Tauc plots, PL (**320 nm** excitation), EIS, transient photocurrent under on/off illumination |
+| Morphology | SEM and EDS mapping |
+| Pollutants | Rhodamine B (RhB, cationic) and methyl orange (MO, anionic), aqueous |
+| Dye concentration | **10, 15, 20 and 25 mg/L** in the concentration series (Fig. 4e, f) |
+| Dark adsorption | **1 h** to reach equilibrium before irradiation (§3.3) |
+| Photocatalysis time | **70 min** for the dye tests (Tables 3, 4); **300 min** for the real wastewater (Fig. 8) |
+| Light source | "Visible light"; lamp type, spectrum and power are not stated in the main text |
+| Analytics | C/C~0~ by UV–vis; COD by the potassium dichromate method at **600 nm**; LC–MS for intermediates; ESR with DMPO for ·OH and ·O~2~^−^ |
+| Radical scavengers | Isopropanol (IPA), p-benzoquinone (pBQ), KBrO~3~, EDTA-Na~2~ (§3.4.1) |
+| Real wastewater | Dyeing effluent (Juxin Dyeing & Finishing Co., Yiwu, Zhejiang); COD **1836 mg/L**, pH **8.55**, adjusted to pH **7**, filtered and diluted tenfold; **100 mg** catalyst in **100 mL** |
+:::
+
+## Reference and error {#reference-and-error}
+
+**Reference.** The comparison is internal: the same protocol was run on TiO~2~/AC, F-TiO~2~/AC and TiO~2~/SiO~2~/AC, with pure AC and pure TiO~2~ as the two end members. There is no certified reference material and no cross-laboratory check; TiO~2~-P25 appears only as a literature value for the optical absorption edge (**415 nm**), not as a photocatalytic benchmark run here.
+
+**Mesh.** Not applicable — this is a bench-scale experiment, so there is no grid or discretisation error to report; "conditions" above means the synthesis and test protocol.
+
+**Error.** No replicate count, standard deviation or error bar is reported, and the figures show a single point per condition. Reproducibility is claimed only qualitatively for the photocurrent ("consistent reproducibility across multiple light on/off cycles", §3.1.5). Since no quantitative uncertainty is given, differences of a few percentage points between samples should not be over-interpreted.
 
 ## What I would do differently today
 
 - **Put the synthesis and test conditions in the main text.** Precursor amounts, hydrothermal temperature and time, lamp spectrum and power, and the catalyst loading for the dye tests are not given in the article itself; §2 only points to the Supporting Information. A reader cannot reproduce the 70 min runs from the paper alone.
-- **Report replicates and error bars.** Every kinetic point is a single measurement, and some of the comparisons are decided by 1–3 percentage points (for example 99.7 % versus 97.9 % RhB for the F/SiO2 and F-only samples). Without a stated uncertainty, those differences are hard to defend.
-
-## AI assistance
-
-This page was drafted by AI from the published paper, then checked and approved by me. The figures were cropped from the paper PDF by script (`tools/crop_figures.py`) and copied here unchanged; they are reproduced from Zhu et al. (2024), © 2024 Elsevier Ltd. The summary and the section text are AI paraphrases of the paper, not quotations; every number was checked against the paper's tables and sections.
-
-## Full text
-
-The published version is available from the publisher via the DOI link below.
-
-[doi:10.1016/j.materresbull.2024.112826](https://doi.org/10.1016/j.materresbull.2024.112826)
+- **Report replicates and error bars.** Every kinetic point is a single measurement, and some comparisons are decided by 1–3 percentage points (for example 99.7 % versus 97.9 % RhB for the F/SiO~2~ and F-only samples). Without a stated uncertainty, those differences are hard to defend.
+- **Report adsorption and photocatalysis as separate columns** for every sample and concentration, so the synergy the conclusion argues for can be read directly from one table.
 
 ## Citation {#citation}
 
-Zhu J., Zhu Y., Chen Z., Zhao Y., Chen G. (2024). Fluorine-doped TiO2/SiO2/activated carbon ternary hybrids: Enhancing adsorption and photocatalytic degradation of rhodamine B and methyl orange. *Materials Research Bulletin*, 176, 112826. [doi:10.1016/j.materresbull.2024.112826](https://doi.org/10.1016/j.materresbull.2024.112826)
+::: {.cite-box}
+Zhu J., Zhu Y., Chen Z., Zhao Y., Chen G. (2024). Fluorine-doped TiO~2~/SiO~2~/activated carbon ternary hybrids: Enhancing adsorption and photocatalytic degradation of rhodamine B and methyl orange. *Materials Research Bulletin*, 176, 112826. [doi:10.1016/j.materresbull.2024.112826](https://doi.org/10.1016/j.materresbull.2024.112826)
+
+**Full text** is available from the publisher via the DOI link.
+
+**AI assistance.** This page was drafted by AI from the published paper; the figures were cropped from the PDF by script and are reproduced with acknowledgement. I checked the text and the figure selection against the paper; all numbers are quoted from it.
+:::

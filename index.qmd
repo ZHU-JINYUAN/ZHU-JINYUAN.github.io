@@ -1,23 +1,61 @@
 ---
-title: "Jinyuan Zhu"
-subtitle: "Two-phase flow in porous media · CFD validated against experiments"
+pagetitle: "Jinyuan Zhu"
+page-layout: full
+title-block-banner: false
 toc: false
 listing:
   id: latest
   contents: posts
   sort: "date desc"
-  type: grid
-  max-items: 3
-  fields: [image, date, title, description]
+  template: _cards.ejs
+  exclude:
+    featured: true
+  fields: [image, date, title, description, categories, kicker, short]
+  date-format: "MMMM YYYY"
 ---
 
-I am a PhD candidate in a joint program between the Eastern Institute of Technology, Ningbo and The Hong Kong Polytechnic University (expected graduation: 2028).
+```{=html}
+<section class="home-hero">
+  <a href="posts/2024-solvent-modified-cn-sio2/index.html"><img src="posts/2024-solvent-modified-cn-sio2/paper-fig-01.png" alt="Solvothermal routes that tune the carbon-nitride framework"></a>
+  <div>
+    <div class="kicker">Featured · Photocatalysis &amp; hydrogen</div>
+    <h1><a href="posts/2024-solvent-modified-cn-sio2/index.html">The solvent decides the framework</a></h1>
+    <p>Treating the same carbon nitride in ethanol, DMF or water and then loading SiO<sub>2</sub> changes which bonds survive. The ethanol route cleared 300 mg/L rhodamine B and produced H<sub>2</sub> six times faster than plain carbon nitride.</p>
+    <a class="more" href="posts/2024-solvent-modified-cn-sio2/index.html">Read the case study →</a>
+  </div>
+</section>
 
-My research is gas–liquid two-phase transport and phase equilibrium in porous media for hydrogen energy. I build CFD models of capillary-dominated flow and check them against microfluidic experiments.
+<section class="home-intro">
+  <div class="who">
+    <h2>Jinyuan Zhu</h2>
+    <p>PhD candidate, joint program of the Eastern Institute of Technology, Ningbo and The Hong Kong Polytechnic University (expected 2028). I study gas–liquid two-phase transport and phase equilibrium in porous media for hydrogen energy, with simulations checked against experiments.</p>
+    <p>This site is my working notebook. Each case study states its conditions, reference and error, and marks which parts were AI-assisted.</p>
+  </div>
+  <aside class="now">
+    <div class="kicker">Now working on</div>
+    <h3>Hydrogen in porous media</h3>
+    <p>Capillary-dominated two-phase flow in microfluidic chips, modelled in COMSOL and checked against experiments. First case study planned for early 2027.</p>
+  </aside>
+</section>
+```
 
-This site is my working notebook. Every case study states its conditions, mesh, reference solution and error, and marks which parts were AI-assisted.
-
-## Latest projects
+::: {.section-head}
+## Latest research
+[All projects →](projects.qmd)
+:::
 
 ::: {#latest}
 :::
+
+::: {.section-head}
+## Research themes
+[Publications →](publications.qmd)
+:::
+
+```{=html}
+<div class="themes">
+  <div class="theme"><div class="status">PhD · current</div><h3>Hydrogen &amp; porous media</h3><p>Two-phase transport and phase equilibrium of hydrogen systems; COMSOL models validated with microfluidics.</p></div>
+  <div class="theme"><div class="status">MSc · 5 papers</div><h3>Photocatalysis</h3><p>Carbon-nitride, TiO<sub>2</sub> and ferrite photocatalysts for dye wastewater and H<sub>2</sub> evolution, first author on all five.</p></div>
+  <div class="theme"><div class="status">BSc · thesis</div><h3>Heat-transfer CFD</h3><p>Baffle design in shell-and-tube heat exchangers, simulated in ANSYS Fluent.</p></div>
+</div>
+```

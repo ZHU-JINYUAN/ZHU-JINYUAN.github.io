@@ -1,129 +1,161 @@
 ---
-title: "L-shaped baffles in a shell-and-tube heat exchanger"
-description: "Undergraduate thesis: CFD comparison of L-shaped and single-segmental baffles. An 80 mm horizontal plate gave the best balance of heat transfer and pressure drop."
+title: "The 80 mm L-shaped baffle beats the segmental baseline on pressure and overall performance"
+description: "Undergraduate CFD thesis comparing L-shaped and single-segmental baffles in a shell-and-tube heat exchanger, with plate lengths from 20 to 200 mm. Pressure loss bottoms out at 80–120 mm plates, and the 80 mm plate tops the Z factor at all three inlet velocities."
 date: 2021-06-01
-categories: [CFD, heat transfer, Fluent, undergraduate]
-image: z-gain.png
+categories: [CFD, heat transfer, shell-and-tube, undergraduate]
+image: cover.png
+kicker: "Heat transfer · CFD"
+short: "CFD shows the 80 mm L-shaped baffle cuts shell-side pressure loss by 11–13 % and lifts the Z factor by 12.3–13.7 %."
+pdf-allowed: true
 ---
 
-## Summary
+::: {.lead-figure .column-body-outset}
+![Fig. 13 (paper). Velocity field of the L-shaped baffle heat exchanger with an 80 mm horizontal plate.](paper-fig-13.png)
+:::
 
-My undergraduate thesis at Shenyang Aerospace University (2021) compared a new **L-shaped baffle** with the common **single-segmental baffle** in a shell-and-tube heat exchanger, using RANS CFD (standard *k*–*ε*) in ANSYS Fluent. The thesis received the university's Outstanding Undergraduate Thesis award. The work was later published in a journal, with me as the last author ([Wan et al., 2023](#citation)).
+::: {.byline}
+**Jinyuan Zhu**, last author · undergraduate thesis, School of Energy and Environment, Shenyang Aerospace University (2021), which received the university's Outstanding Undergraduate Thesis award · corresponding author Tao Zhang · my role, confirmed by me (the paper has no CRediT statement): *last author; I built the geometry in SolidWorks and ran the Fluent simulations* · published in *Liaoning Chemical Industry* ([citation](#citation))
+:::
 
-Main result: with an **80 mm** horizontal plate, the L-shaped baffle lowered the shell-side pressure drop by **11–13 %** and raised the overall performance factor by **12.3–13.7 %** across the three inlet velocities tested.
+```{=html}
+<div class="stats">
+  <div class="stat"><div class="num">11–13<small> %</small></div><div class="lbl">lower shell-side pressure loss than the segmental baffle, 80 mm plate</div></div>
+  <div class="stat"><div class="num">12.3–13.7<small> %</small></div><div class="lbl">higher Z factor at 1, 3 and 5 m/s, 80 mm plate</div></div>
+  <div class="stat"><div class="num">7.29<small> %</small></div><div class="lbl">higher shell-side outlet temperature at 1 m/s</div></div>
+  <div class="stat"><div class="num">2.56<small> %</small></div><div class="lbl">difference between the 1.35 and 1.71 million-cell meshes</div></div>
+</div>
+```
 
-![Overall-performance gain of the 80 mm L-shaped baffle. Redrawn from the values reported in the paper.](z-gain.png){width=80%}
+::: {.standfirst}
+Can a simple change in baffle geometry improve the heat-transfer/pressure-drop trade-off of a shell-and-tube exchanger without a new shell? This thesis tests an L-shaped baffle against the conventional single-segmental baffle in the same RANS CFD setup and sweeps the horizontal-plate length. The answer is yes, but only in a narrow window: an 80 mm plate cuts shell-side pressure loss by 11–13 %, raises the outlet temperature by 7.29 % at 1 m/s, and lifts the overall Z factor by 12.3–13.7 %; shorter plates behave like the baseline and longer plates choke the gap between plate and baffle.
+:::
 
-## My role
+::: {.callout-note collapse="true" appearance="simple"}
+## Where each number comes from
 
-For the thesis I built the geometry in SolidWorks and ran the Fluent simulations. The journal version appeared in 2023; I am the last author.
+- **Pressure-loss reduction 11–13 %** — Sections 2.1 and 2.4, conclusion (2); the minimum sits at 80–120 mm plates and holds at all three velocities (Figs. 5–7).
+- **Outlet-temperature gain 7.29 %** — Section 2.2, conclusion (3): 80 mm plate at 1 m/s (Fig. 9).
+- **Maximum temperature drop 5.18 %** — Section 2.2, conclusion (3): 3 m/s and 5 m/s (Figs. 10–11).
+- **Z-factor gains 12.3, 12.4 and 13.7 %** — Section 2.4, Figs. 15–17: 1, 3 and 5 m/s inlet velocity, 80 mm plate.
+- **Mesh check 2.56 %** — Section 1.2.5, Fig. 3: six meshes from 0.42 to 2.59 million cells, outlet temperatures of both streams as the check quantity; 1.35 and 1.71 million cells differ by 2.56 %.
+- **Case setup** — Sections 1.2.1 and 1.2.4: plate lengths 20–200 mm, shell side 1, 3 and 5 m/s at 20 °C, tube side 0.5 m/s at 100 °C.
+:::
 
-## Case setup
+## Results
 
-| Item | Setting |
-|---|---|
-| Solver | ANSYS Fluent 2020, incompressible, no internal heat source |
-| Turbulence model | Standard *k*–*ε* |
-| Shell side | Liquid water, inlet 20 °C, inlet velocity 1, 3 and 5 m/s |
-| Tube side | Engine oil, inlet 100 °C, inlet velocity 0.5 m/s |
-| Outlets | Pressure outlet, gauge pressure 0 (reference 101 kPa) |
-| Geometry varied | Horizontal-plate length 20, 40, 80, 120, 160 and 200 mm; single-segmental baffle as baseline |
-| Mesh | Unstructured tetrahedra (ANSYS Meshing), mean element quality above 0.82 |
+All figures are from the published paper ([Wan et al., 2023](#citation)); captions are translated from Chinese. The same geometry is run with horizontal plates of 20–200 mm at three shell-side inlet velocities, always against the single-segmental baseline.
 
-## Mesh independence
-
-Six meshes from 0.42 to 2.59 million cells were compared, using the outlet temperatures of both streams as the check quantity. Results on the 1.35-million and 1.71-million-cell meshes differed by **2.56 %**, so the 1.35-million-cell mesh was chosen to save computing time. That 2.56 % is the only quantified numerical uncertainty in the study.
-
-## Reference solution and error
-
-**None.** The study compares designs against each other in the same CFD setup; it was not checked against experiments or an empirical correlation. Treat the percentages as relative trends, not absolute predictions.
-
-## Results from the paper
-
-All figures in this section are from the published paper ([Wan et al., 2023](#citation)); captions are translated from Chinese. Horizontal-plate lengths of 20–200 mm are compared at three shell-side inlet velocities.
+::: {.panel-tabset}
 
 ### Model and mesh
 
-![Fig. 1 (paper). Mesh of the L-shaped baffle heat exchanger.](paper-fig-01.png){width=100%}
+The exchanger is meshed with unstructured tetrahedra in ANSYS Meshing; the paper reports a mean Element Quality above 0.82, which it takes as sufficient for the calculation. Six cell counts from 0.42 to 2.59 million were then compared on the outlet temperatures of both streams, and the 1.35-million-cell mesh was kept because it differs from the 1.71-million-cell one by only 2.56 %.
 
-![Fig. 2 (paper). Mesh quality (Element Quality) distribution.](paper-fig-02.png){width=80%}
+![Fig. 1 (paper). Mesh of the L-shaped baffle heat exchanger.](paper-fig-01.png)
+
+![Fig. 2 (paper). Mesh quality (Element Quality) distribution.](paper-fig-02.png){width=70%}
 
 ![Fig. 3 (paper). Hot- and cold-stream outlet temperatures versus mesh size (mesh independence).](paper-fig-03.png){width=70%}
 
 ### Pressure
 
-![Fig. 4 (paper). Shell-side pressure field for different horizontal-plate lengths.](paper-fig-04.png){width=100%}
+Shell-side pressure is highest at the inlet and falls along the flow path; it is higher where the stream impinges on the tube bundle and near the baffle, and lower in the wake. The pressure drop first falls and then rises with plate length, with a minimum around 80–120 mm where all three velocities are 11–13 % below the segmental baffle. Very short plates barely disturb the flow, so the field resembles the baseline; at 200 mm the gap between plate and baffle becomes too narrow, pressure there builds up, the tube bundle and baffle are scoured hard, and the paper warns that the flow may not leave cleanly and the shell can rupture.
 
-::: {layout-ncol=3}
-![Fig. 5 (paper). Shell-side pressure loss, 1 m/s.](paper-fig-05.png){width=100%}
-![Fig. 6 (paper). Shell-side pressure loss, 3 m/s.](paper-fig-06.png){width=100%}
-![Fig. 7 (paper). Shell-side pressure loss, 5 m/s.](paper-fig-07.png){width=100%}
+![Fig. 4 (paper). Shell-side pressure field for different horizontal-plate lengths (40, 120 and 200 mm).](paper-fig-04.png)
+
+::: {layout-ncol=2}
+![Fig. 5 (paper). Shell-side pressure loss versus plate length, 1 m/s.](paper-fig-05.png)
+
+![Fig. 6 (paper). Shell-side pressure loss versus plate length, 3 m/s.](paper-fig-06.png)
 :::
+
+![Fig. 7 (paper). Shell-side pressure loss versus plate length, 5 m/s.](paper-fig-07.png)
 
 ### Temperature
 
-![Fig. 8 (paper). Shell-side temperature field for different horizontal-plate lengths.](paper-fig-08.png){width=100%}
+The temperature field mirrors the pressure field: the shell-side inlet is coldest and the stream warms along the path, with a hot stagnant zone in the wake of the tubes and a hotter region between two baffles where the flow is strongly scoured. Longer plates trap fluid in the narrow gap, so the outlet temperature rises for the wrong reason — longer residence time and a larger thermal load on the structure. The paper puts the temperature optimum around 60–80 mm: at 1 m/s the 80 mm plate raises the shell-side outlet temperature by 7.29 % over the segmental baffle, while above 3 m/s the largest change is a 5.18 % drop.
 
-::: {layout-ncol=3}
-![Fig. 9 (paper). Shell-side outlet temperature, 1 m/s.](paper-fig-09.png){width=100%}
-![Fig. 10 (paper). Shell-side outlet temperature, 3 m/s.](paper-fig-10.png){width=100%}
-![Fig. 11 (paper). Shell-side outlet temperature, 5 m/s.](paper-fig-11.png){width=100%}
+![Fig. 8 (paper). Shell-side temperature field for different horizontal-plate lengths (40, 120 and 200 mm).](paper-fig-08.png)
+
+::: {layout-ncol=2}
+![Fig. 9 (paper). Shell-side outlet temperature versus plate length, 1 m/s.](paper-fig-09.png)
+
+![Fig. 10 (paper). Shell-side outlet temperature versus plate length, 3 m/s.](paper-fig-10.png)
 :::
+
+![Fig. 11 (paper). Shell-side outlet temperature versus plate length, 5 m/s.](paper-fig-11.png)
 
 ### Velocity
 
-![Fig. 12 (paper). Velocity field, single-segmental baffle.](paper-fig-12.png){width=100%}
+The horizontal plate turns the stream as it crosses the tube bundle, and the outlet flow rate exported from Post matches the inlet, so mass is conserved. In the gap between the plate and the next baffle the flow area changes abruptly and the local velocity peaks — most visibly at 200 mm, which the paper flags as bad for structural stability. Short plates instead leave a stagnant zone behind them, which is bad for heat transfer, so an intermediate plate length is what keeps the exchanger both stable and effective.
 
-![Fig. 13 (paper). Velocity field, L-shaped baffle with 80 mm horizontal plate.](paper-fig-13.png){width=100%}
+![Fig. 12 (paper). Velocity field, single-segmental baffle.](paper-fig-12.png)
 
-![Fig. 14 (paper). Velocity field, L-shaped baffle with 200 mm horizontal plate.](paper-fig-14.png){width=100%}
+::: {layout-ncol=2}
+![Fig. 13 (paper). Velocity field, L-shaped baffle with 80 mm horizontal plate.](paper-fig-13.png)
 
-### Overall performance (Z factor)
-
-::: {layout-ncol=3}
-![Fig. 15 (paper). Z factor, 1 m/s.](paper-fig-15.png){width=100%}
-![Fig. 16 (paper). Z factor, 3 m/s.](paper-fig-16.png){width=100%}
-![Fig. 17 (paper). Z factor, 5 m/s.](paper-fig-17.png){width=100%}
+![Fig. 14 (paper). Velocity field, L-shaped baffle with 200 mm horizontal plate.](paper-fig-14.png)
 :::
 
-## Performance metric
+### Summary chart
 
-Overall performance was judged with a *Z* factor that weighs the temperature change against the pressure loss, relative to the baseline baffle:
+Overall performance is scored with the Z factor, which weighs the shell-side temperature change against the pressure loss relative to the baseline baffle:
 
 $$
 Z = \frac{\Delta t / \Delta t_0}{\Delta P / \Delta P_0}
 $$
 
-where $\Delta t$ is the shell-side temperature difference between inlet and outlet and $\Delta P$ is the shell-side pressure loss. Subscript 0 is the single-segmental baffle.
+where $\Delta t$ is the shell-side inlet-to-outlet temperature difference and $\Delta P$ the shell-side pressure loss; subscript 0 is the single-segmental baffle. At 1, 3 and 5 m/s the 80 mm plate scores 12.3, 12.4 and 13.7 % above the baseline, more than any other plate length. The bar chart is redrawn from those published values with [`scripts/l_baffle_summary.py`](https://github.com/ZHU-JINYUAN/ZHU-JINYUAN.github.io/blob/main/scripts/l_baffle_summary.py):
+
+![Overall-performance gain of the 80 mm L-shaped baffle over the single-segmental baffle, redrawn from the values reported in the paper.](z-gain.png)
+
+::: {layout-ncol=2}
+![Fig. 15 (paper). Z factor versus plate length, 1 m/s.](paper-fig-15.png)
+
+![Fig. 16 (paper). Z factor versus plate length, 3 m/s.](paper-fig-16.png)
+:::
+
+![Fig. 17 (paper). Z factor versus plate length, 5 m/s.](paper-fig-17.png)
+
+:::
+
+*Figures 1–17 were cropped from the paper by script (`tools/crop_figures.py`) and are reproduced from Wan et al. (2023); captions were translated with AI help.*
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Case setup and mesh
+
+| Item | Setting (as reported) |
+|---|---|
+| Solver | ANSYS Fluent 2020, incompressible, no internal heat source |
+| Turbulence model | Standard *k*–*ε* |
+| Shell side | Liquid water, inlet 20 °C, inlet velocity 1, 3 and 5 m/s |
+| Tube side | Engine oil, inlet 100 °C, inlet velocity 0.5 m/s |
+| Outlets | Pressure outlet, static pressure 0, reference pressure 101 kPa |
+| Geometry varied | Horizontal-plate length 20, 40, 80, 120, 160 and 200 mm; single-segmental baffle as baseline |
+| Mesh | Unstructured tetrahedra (ANSYS Meshing), mean Element Quality above 0.82 (Section 1.2.3) |
+| Mesh independence | Six meshes of 422 044, 706 901, 1 349 714, 1 709 204, 2 021 597 and 2 591 680 cells; outlet temperatures of both streams as the check quantity (Section 1.2.5, Fig. 3) |
+| Mesh chosen | 1 349 714 cells: 1 349 714 and 1 709 204 cells differ by 2.56 %, so the smaller mesh was kept to save computing time |
+| Post-processing | ANSYS Post for pressure drop and temperature difference between inlet and outlet (Section 1.2.1) |
+:::
+
+## Reference and error {#reference-and-error}
+
+**Reference.** Every case is compared with the conventional **single-segmental baffle** run in the same solver, mesh family and boundary conditions, so the percentages are relative trends within one consistent setup (Sections 1.2.1–1.2.4).
+
+**Error.** The study was not checked against experiments or an empirical correlation, and the paper reports no replicate runs, error bars or fit statistics. The only quantified numerical uncertainty is the **2.56 %** mesh-to-mesh difference (Section 1.2.5) — the same order as the design differences it is used to rank, such as the **5.18 %** temperature change. Treat the percentages as relative trends, not absolute predictions.
 
 ## What I would do differently today
 
-- **Validate the baseline** against a shell-side correlation (Kern or Bell–Delaware) before comparing designs.
-- **Use a standard metric** such as $(j/j_0)/(f/f_0)^{1/3}$ so the result can be compared with other baffle studies.
-- **Report uncertainty**: the 2.56 % mesh difference is of the same order as some of the design differences (for example the 5.18 % temperature drop), so each comparison needs an error bar.
-
-## Reproducing the figure
-
-The chart above was redrawn from the numbers in the paper with this script ([`scripts/l_baffle_summary.py`](https://github.com/ZHU-JINYUAN/ZHU-JINYUAN.github.io/blob/main/scripts/l_baffle_summary.py)):
-
-```python
-velocity = ["1 m/s", "3 m/s", "5 m/s"]
-z_gain = [12.3, 12.4, 13.7]   # % increase in Z factor
-ax.bar(velocity, z_gain)
-```
-
-## AI assistance
-
-This page was drafted with AI help from the published paper and my thesis notes, then checked by me. The summary chart at the top was redrawn by script from published numbers. Figures 1–17 were cropped from the paper by script (`tools/crop_figures.py`) and are reproduced from Wan et al. (2023); captions were translated with AI help.
-
-## Full text
-
-- PDF (Chinese): [wan-2023-l-baffle.pdf](wan-2023-l-baffle.pdf)
-
-**Original abstract (Chinese):**
-
-> 换热器内折流板是影响其换热效率的关键部件，对折流板进行优化设计可以有效提高换热器的换热效率，从而提高能源利用率，节约能源。对新型 L 型折流板进行了研究，利用 CFD 原理，建立了 L 型折流板换热器的几何模型，并与普遍的单弓形折流板进行对比分析。结果表明 L 型折流板横板长度为 80 mm 时其综合性能最佳，压力损失较单弓形折流板降低了 11%~13%，当流速在 1~3 m/s 时，换热效率提高了 7.29%；当流速大于 3 m/s 时，最大降幅为 5.18%，且当流速为 1 m/s、3 m/s 和 5 m/s 时较单弓形折流板换热器综合性能分别提高了 12.3%、12.4%和 13.7%，为换热器工业设计提供了参考。
+- **Validate the baseline** against a shell-side correlation (Kern or Bell–Delaware) before comparing designs, so the absolute pressure drop and outlet temperature have an anchor.
+- **Use a standard performance metric** such as $(j/j_0)/(f/f_0)^{1/3}$, so the result can be compared with other baffle studies instead of only with its own baseline.
+- **Report uncertainty**: with a 2.56 % mesh difference and a 5.18 % temperature effect, each comparison needs an error bar before the ranking of plate lengths can be trusted.
 
 ## Citation {#citation}
 
+::: {.cite-box}
 Wan P., Yu W., Ma Y., Zhang T., Zhu J. (2023). 换热器内 L 型折流板的优化设计 [Optimization design of L-shaped baffles in heat exchangers]. *Liaoning Chemical Industry*, 52(7), 983–988. [doi:10.14029/j.cnki.issn1004-0935.2023.07.026](https://doi.org/10.14029/j.cnki.issn1004-0935.2023.07.026)
+
+**Full text** is available in Chinese as a PDF in this folder: [wan-2023-l-baffle.pdf](wan-2023-l-baffle.pdf).
+
+**AI assistance.** This page was drafted by AI from the published paper and my thesis notes, and I checked it. The summary chart was redrawn by script from the published Z-factor values; Figs. 1–17 were cropped from the PDF by script and are reproduced from Wan et al. (2023), with captions translated with AI help.
+:::

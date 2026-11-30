@@ -1,96 +1,119 @@
 ---
-title: "Zinc ferrites for the photocatalytic degradation of organic pollutants: preparation and modification"
-description: "Review: how ZnFe2O4 is synthesised (hydrothermal, co-precipitation, sol-gel, biosynthesis and others) and how it is modified (doping, composites, morphology) to degrade dyes, phenols and antibiotics. Built on a survey of 951 papers from 2012–2021."
+title: "ZnFe₂O₄ photocatalysts: the preparation route sets the baseline, modification sets the gain"
+description: "A survey of 951 papers from 2012–2021 on how zinc ferrite photocatalysts are made and modified to degrade dyes, phenols and antibiotics. ZnFe₂O₄'s 1.9 eV gap is both the advantage — visible-light reach — and the problem: fast recombination, which is why most of the literature is about modification."
 date: 2022-08-28
 categories: [review, photocatalysis, materials]
-image: paper-fig-02.png
+image: cover.png
+kicker: "Review · Photocatalysis"
+short: "How ZnFe₂O₄ photocatalysts are made and modified: 951 papers surveyed, and why 1.9 eV is both the advantage and the problem."
+pdf-allowed: true
 ---
 
-## Summary
+::: {.lead-figure .column-body-outset}
+![Fig. 2 (paper). The literature survey behind the review, 2012–2021: (a) fields of the publications; (b) attention to each preparation method.](paper-fig-02.png)
+:::
 
-This review collects the preparation routes and the modification strategies for **zinc ferrite (ZnFe₂O₄)** photocatalysts, and their use for degrading organic pollutants in water. ZnFe₂O₄ usually has a normal spinel structure and a narrow band gap of **1.9 eV**, against 3.2 eV for TiO₂ and ZnO (§3.2), so it can use a larger part of the visible spectrum — about **46 %** of the energy in sunlight sits in the visible region (§3.2) — and its magnetic moment makes it easy to recover. The same narrow gap is also the problem: photogenerated electron–hole pairs recombine quickly, which is why most of the literature is about modification rather than about the bare material.
+::: {.byline}
+**Jinyuan Zhu**, first author · MSc work, Faculty of Maritime and Transportation, Ningbo University · corresponding authors Yingying Zhu and Yan Yao · my CRediT role: *conceptualization, writing – original draft* · published in *International Journal of Environmental Research and Public Health* ([citation](#citation))
+:::
 
-The review describes four preparation routes in detail — hydrothermal/solvothermal, co-precipitation, sol–gel and biosynthesis — and tabulates seven more (microwave, ball milling, vapour deposition, sonochemical, pulsed laser, ceramic, spray pyrolysis), each with its principle, advantage and shortcoming (Table 2). Modification is grouped into three families: elemental doping, composite formation (conducting polymers, metal oxides, metal sulfides, carbon materials) and morphological modification from 0D to 3D. The survey behind it is a ScienceDirect search for "zinc ferrite" and "photocatalysis" that returned **951 articles for 2012–2021** (§1, Fig. 2).
+```{=html}
+<div class="stats">
+  <div class="stat"><div class="num">951</div><div class="lbl">papers on ZnFe₂O₄ photocatalysis surveyed, 2012–2021 (Fig. 2)</div></div>
+  <div class="stat"><div class="num">1.9<small> eV</small></div><div class="lbl">ZnFe₂O₄ band gap, against 3.2 eV for TiO₂ and ZnO</div></div>
+  <div class="stat"><div class="num">46<small> %</small></div><div class="lbl">of the energy in sunlight falls in the visible region</div></div>
+  <div class="stat"><div class="num">11–500<small> W</small></div><div class="lbl">lamp power across the 24 compiled studies — efficiencies are not directly comparable</div></div>
+</div>
+```
 
-Key numbers (all from the paper):
+::: {.standfirst}
+This review asks a practical question: given that ZnFe₂O₄ absorbs visible light but loses its carriers to fast recombination, what do the preparation route and the three modification families actually change? Its answer, drawn from 951 papers, is that the synthesis route fixes particle size, crystallinity and magnetic recovery before any doping is applied; doping and composites then act on the band gap and on carrier separation, while the reported efficiencies stay tied to each study's own lamp and dose.
+:::
 
-| Result | Value | Where |
-|---|---|---|
-| Band gap of ZnFe₂O₄ | **1.9 eV** (TiO₂ and ZnO: 3.2 eV) | §3.2 |
-| Visible share of sunlight energy | **46 %** | §3.2 |
-| Papers surveyed, 2012–2021 | **951** | §1, Fig. 2 |
-| Preparation methods covered | 4 in detail + 7 in Table 2 | §2, Table 2 |
-| Highest dye removal in Table 4 | 100 % RhB in 120 min (ZnFe₂O₄/CdS, 1 g/L) and 100 % MB in 19 min (ZFO/FTO film, 350 W Xe) | Table 4, entries 15 and 23 |
-| Antibiotic removal | 96.5 % ciprofloxacin in 180 min (ZnFe₂O₄/Fe₂O₃, 300 W Xe lamp) | Table 4 |
-| Phenol removal | 100 % in 30 min (γ-MnO₂@ZnFe₂O₄/rGO) | Table 4 |
+::: {.callout-note collapse="true" appearance="simple"}
+## Where each number comes from
 
-Those efficiencies look impressive in isolation, but they are not comparable: the lamp powers reported in Table 4 run from **11 W to 500 W**, the catalyst loadings from **0.03 to 1.5 g/L**, and several entries leave the light source or the dose blank ("——").
+- **951 papers, 2012–2021:** ScienceDirect search for "zinc ferrite" and "photocatalysis" (§1, Fig. 2).
+- **1.9 eV** for ZnFe₂O₄, **3.2 eV** for TiO₂ and ZnO, and **46 %** of sunlight energy in the visible region (§3.2).
+- **Table 4**, 24 entries: lamp power **11–500 W**, catalyst dose **0.03–1.5 g/L**; highest dye removals **100 %** RhB in **120 min** (ZnFe₂O₄/CdS, **1 g/L**) and **100 %** MB in **19 min** (ZFO/FTO film, **350 W** Xe); **96.5 %** ciprofloxacin in **180 min**; **100 %** phenol in **30 min**.
+- **Table 3:** lowest reported gap **1.52 eV** (Co/Cu/Y co-doping); Mg series **2.39 → 1.96 eV**; Cr/Ni series **3.78–3.9 eV**; Al doping **1.7 eV** and RhB removal **25.66 → 38.83 %** after **60 min** (§3.1).
+- **Composites:** transient photocurrent **17.5 × 10⁻⁸ A** against **10 × 10⁻⁸ A** for pure ZnFe₂O₄; **126.99 m²/g** for CeO₂/ZnFe₂O₄, **1.57×** the MB activity of pure ZnFe₂O₄ (§3.2.2).
+- **Reuse:** **91–100 %** of initial activity after **three to ten** cycles (Table 4).
+:::
 
-## My role
+## Results
 
-**First author.**
+Only the four figures the authors drew themselves are reproduced here; each tab follows one part of the review, and figures reprinted from the primary studies are not copied to this page.
 
-The paper's Author Contributions statement credits me (J.Z.) with conceiving the review together with Yingying Zhu and with preparing the draft together with co-authors. Yingying Zhu, the corresponding author, and Yan Yao reviewed and edited the manuscript. The work was done at the Faculty of Maritime and Transportation, Ningbo University, while I was a master's student there (confirmed by me).
+::: {.panel-tabset}
 
+### Hydrothermal and solvothermal
+
+Hydrothermal synthesis dissolves Zn²⁺ and Fe³⁺ in a 1:2 ratio, adds ethylene glycol or ethanol dropwise, and recrystallises the precursor in an autoclave at elevated pressure (§2.1). Reactant concentration, temperature, time, pH and surfactant set the purity, particle size and saturation magnetisation; the price is long reaction times and expensive autoclave equipment. The solvothermal variant replaces water with an organic solvent, which widens the usable precursor set but turns the solvent itself into a variable — the wrong choice can degrade the product (§2.1). The schematic below is drawn for an autoclave at **200 °C** for **8 h**.
+
+![Fig. 3 (paper). General steps of the hydrothermal synthesis of ZnFe₂O₄.](paper-fig-03.png)
+
+### Co-precipitation
+
+Soluble metal salts — sulfate, nitrate or chloride — are co-precipitated with NaOH, oxalate or carbonate, then dried and sintered (§2.2). The route is simple and cheap and suits large-scale production, but the product agglomerates and purity is pH-dependent: at pH **6** the precipitate was not pure, while high-purity ZnFe₂O₄ was obtained on raising the pH to **13** (§2.2). The schematic shows the precipitation at **95 °C**, oxidant addition, washing and centrifugation, and drying at **120 °C** for **24 h**.
+
+![Fig. 5 (paper). General steps of the co-precipitation route to ZnFe₂O₄.](paper-fig-05.png)
+
+### Sol–gel
+
+Metal nitrates are mixed with citric acid and ammonia is added dropwise; the schematic places the stirring step at **70 °C**, drying at **200 °C** for **24 h**, and calcination at **900 °C** (Fig. 6). Molecular-level mixing gives homogeneous, high-purity oxides, and calcination temperature is the main lever on the final properties — raising it from **550** to **900 °C** changed them measurably (§2.3).
+
+![Fig. 6 (paper). General steps of the sol–gel synthesis of ZnFe₂O₄.](paper-fig-06.png)
+
+Biosynthesis, the fourth route, replaces chemical reagents with plant extracts, fruit peels, seeds, biomass waste, sugar or bacteria; the biomolecules act as capping and reducing agents, which gives the process low cost and low waste, and the review treats it as the most promising route for large-scale preparation (§2.4).
+
+### Doping and composites
+
+Doping at the A site (Zn²⁺), the B site (Fe³⁺) or the O site shifts the gap and the cation distribution, and the direction depends entirely on the dopant: the Mg series falls from **2.39 eV** for undoped ZnFe₂O₄ to **1.96 eV** at Zn₀.₅Mg₀.₅Fe₂O₄, the Cr/Ni series is reported at **3.78–3.9 eV**, and Co/Cu/Y co-doping reaches the lowest value in the table, **1.52 eV** (Table 3, §3.1). Al doping is the worked example: gap down to **1.7 eV**, RhB removal up from **25.66 %** to **38.83 %** after **60 min** of visible light (§3.1).
+
+Composites attack recombination directly. ZnFe₂O₄/SnFe₂O₄ lifts the transient photocurrent to **17.5 × 10⁻⁸ A** from **10 × 10⁻⁸ A** and doubles the saturation magnetisation, which also helps separation; CeO₂/ZnFe₂O₄ reaches **126.99 m²/g** and is **1.57×** as active as pure ZnFe₂O₄ for MB (§3.2.2). Morphology is the least developed lever — the review notes that work so far is mostly one-dimensional and expects the next gains from 0D-to-3D structuring (§3.3, §4). The figures in these sections are reprinted from the primary studies, so they are not copied here.
+
+### What the compiled data show
+
+Table 4 gathers 24 entries with catalyst and dose, modification type, light source, pollutant and concentration, time or efficiency, and cycle stability. The headline numbers are high — **100 %** RhB in **120 min** over ZnFe₂O₄/CdS at **1 g/L**, **100 %** MB in **19 min** over a ZFO/FTO film under a **350 W** Xe lamp, **96.5 %** ciprofloxacin in **180 min**, **100 %** phenol in **30 min** — but each was measured under its own lamp and loading, so the table is a catalogue of what has been tried rather than a ranking. Reuse is the one property reported consistently: most entries keep **91–100 %** of their initial activity over three to ten cycles.
+
+:::
+
+*Figures reproduced from Zhu et al. (2022), CC BY 4.0. All four are the authors' own drawings and bibliometric summary, cropped unchanged from the published PDF.*
+
+::: {.callout-note collapse="true" appearance="simple"}
 ## Scope of the review
-
-This is a narrative mini-review, not an experiment. The table records what it covers and — just as importantly — what it does not.
 
 | Item | Coverage |
 |---|---|
-| Type | Narrative mini-review of ZnFe₂O₄ photocatalysts for organic-pollutant degradation in water |
-| Literature base | ScienceDirect search, keywords "zinc ferrite" and "photocatalysis"; 951 articles, 2012–2021 (§1, Fig. 2) |
-| Preparation methods | Hydrothermal/solvothermal (§2.1), co-precipitation (§2.2), sol–gel (§2.3), biosynthesis (§2.4); microwave, ball milling, vapour deposition, sonochemical, pulsed laser, ceramic and spray pyrolysis are summarised in Table 2 (§2.5) |
-| Modification methods | Elemental doping at A/B/O sites (§3.1, Table 3); composites with conducting polymers, metal oxides, metal sulfides and carbon materials (§3.2); morphological modification of 0D, 1D, 2D and 3D structures (§3.3) |
+| Type | Narrative mini-review of ZnFe₂O₄ photocatalysts for organic-pollutant degradation in water; no own experiments |
+| Literature base | ScienceDirect search, keywords "zinc ferrite" and "photocatalysis"; **951** articles, 2012–2021 (§1, Fig. 2) |
+| Preparation methods | Hydrothermal/solvothermal (§2.1), co-precipitation (§2.2), sol–gel (§2.3) and biosynthesis (§2.4); microwave, ball milling, vapour deposition, sonochemical, pulsed laser, ceramic and spray pyrolysis are summarised in Table 2 (§2.5) |
+| Modification methods | Elemental doping at A/B/O sites (§3.1, Table 3); composites with conducting polymers, metal oxides, metal sulfides and carbon materials (§3.2); morphological modification from 0D to 3D (§3.3) |
 | Pollutants discussed | Organic dyes (RhB, MB, MO, CR), phenols (phenol, bisphenol A) and antibiotics (tetracycline hydrochloride, ciprofloxacin, levofloxacin) in §3.4; metronidazole also appears in §2.5.1 |
 | Performance data | Table 4: 24 entries with catalyst and dose, modification type, light source, pollutant and concentration, time/efficiency and cycle stability |
-| Not covered | No own experiments, no meta-analysis or normalised benchmarking, no cost or life-cycle analysis, no reactor-scale or continuous-flow data; real matrices appear only in a few entries (e.g. pharmaceutical wastewater, Table 4) |
+| Not covered | No meta-analysis, no normalised benchmarking, no cost or life-cycle analysis, no reactor-scale or continuous-flow data; real matrices appear in only a few entries (e.g. pharmaceutical wastewater, Table 4) |
 | Cut-off | Literature to 2022; the newest references are from 2022 |
-| Benchmarking and uncertainty | No common reference catalyst or reference protocol; efficiencies are reproduced as published, not re-normalised. The review gives no replicate counts, standard deviations or error bars for the compiled data — the only repeat information is the cycle-stability percentage |
-
-## Key takeaways
-
-Only the figures the authors drew themselves are reproduced here (the bibliometric survey and the three process schematics). The remaining figures in the paper are reprinted from the primary studies and are not copied to this page. All four are from Zhu et al. (2022), open access under CC BY 4.0, and are cropped unchanged from the published PDF.
-
-### The literature it is built on
-
-![Fig. 2 (paper). Literature survey on ZnFe₂O₄, 2012–2021: (a) fields of the publications; (b) attention to each preparation method.](paper-fig-02.png){width=100%}
-
-Panel (b) is the useful one: hydrothermal and co-precipitation dominate and are still growing, sol–gel and solvothermal follow, and biosynthesis, microemulsion and polyol stay small. That ranking is what justifies spending most of the review on the first four methods.
-
-### The three routes drawn out step by step
-
-::: {layout-ncol=3}
-![Fig. 3 (paper). General steps of the hydrothermal synthesis of ZnFe₂O₄.](paper-fig-03.png){width=100%}
-![Fig. 5 (paper). General steps of the co-precipitation route to ZnFe₂O₄.](paper-fig-05.png){width=100%}
-![Fig. 6 (paper). General steps of the sol–gel synthesis of ZnFe₂O₄.](paper-fig-06.png){width=100%}
+| Benchmarking | No common reference catalyst or reference protocol; efficiencies are reproduced as published, not re-normalised |
 :::
 
-Read side by side, the three schematics show where the routes differ in practice, from the step labels drawn on them: the hydrothermal route uses an autoclave at 200 °C for 8 h, co-precipitation a 95 °C precipitation step with an oxidant and 120 °C drying for 24 h, and sol–gel citric acid plus ammonia followed by a 900 °C calcination. The review's practical message is that the route sets particle size and crystallinity, and therefore the magnetic and photocatalytic behaviour, before any doping is applied.
+## Reference and error {#reference-and-error}
 
-### What the modification families buy
+**Reference.** Bare ZnFe₂O₄ is the reference within each study: every doping, composite and morphology result is reported as a change relative to undoped ZnFe₂O₄ in the same paper, not relative to a shared benchmark.
 
-- **Doping** changes the band gap and the cation distribution. Table 3 collects both directions: the lowest reported gap is **1.52 eV** (Co/Cu/Y co-doping), the Mg series drops from **2.39 eV** for undoped ZnFe₂O₄ to **1.96 eV** at Zn₀.₅Mg₀.₅Fe₂O₄, while the Cr/Ni series is reported at **3.78–3.9 eV** — so the effect depends entirely on the dopant. Al doping is a worked example: gap down to **1.7 eV** and RhB removal up from **25.66 % to 38.83 %** after 60 min of visible light (§3.1).
-- **Composites** attack recombination directly. The reported gains are large and consistent in direction: ZnFe₂O₄/SnFe₂O₄ raises the transient photocurrent to **17.5 × 10⁻⁸ A** against **10 × 10⁻⁸ A** for pure ZnFe₂O₄, and doubles the saturation magnetisation, which also helps separation (§3.2.2); CeO₂/ZnFe₂O₄ reaches **126.99 m²/g** and is 1.57× as active as pure ZnFe₂O₄ for MB (§3.2.2).
-- **Morphology** is the least developed lever. The review states that work so far is mostly one-dimensional (§4), and that moving to higher-dimensional structures is where it expects the next gains — a claim the paper supports with other groups' results (reprinted figures, not shown here).
-
-Reusability is reported for most Table 4 entries — commonly **91–100 %** of the initial activity after three to ten cycles, with a few entries leaving stability as "——" — which is the point the review makes about ZnFe₂O₄ being recoverable and stable in service.
+**Error.** The 24 compiled entries have **no common reference catalyst and no unified test conditions** — lamp power runs from **11 W to 500 W**, catalyst loading from **0.03 to 1.5 g/L**, and some entries leave the light source or dose unstated ("——"). The efficiency numbers therefore cannot be compared directly from row to row. No replicates, standard deviations or error bars are reported; the only repeat information is the cycle-stability percentage (**91–100 %** over three to ten cycles), which measures reuse, not uncertainty.
 
 ## What I would do differently today
 
 - **Make Table 4 comparable, or say plainly that it is not.** With 11–500 W lamps and 0.03–1.5 g/L loadings, a reader cannot tell whether a composite beats a doped sample. I would add a normalised rate (per gram of catalyst, per incident power) where the source paper allows it, and otherwise state up front that no ranking is possible.
 - **Separate lab-spiked water from real matrices.** Almost every efficiency in Tables 1 and 4 is a single pollutant in clean water; the few real samples (e.g. pharmaceutical wastewater, Table 4) are the interesting ones and deserve their own column. I would also mark, row by row, which statement is the cited study's result and which is the reviewers' synthesis.
 
-## AI assistance
-
-This page was drafted by AI from the published open-access paper (text, tables and figure captions), then checked and edited by me. The four figures were cropped from the paper PDF by script (`tools/crop_figures.py`) and copied here unchanged; they are the authors' own drawings and bibliometric summary. Every number on this page was traced back to a section or a table of the paper; the scope table and the "what I would do differently" points are my own reading, not the paper's claims. No text is copied verbatim beyond short phrases.
-
-## Full text
-
-- PDF (published version, 9.6 MB): [zhu-2022-ijerph.pdf](zhu-2022-ijerph.pdf)
-
-**Open access under CC BY 4.0.** © 2022 by the authors. Licensee MDPI, Basel, Switzerland. This article is distributed under the terms of the Creative Commons Attribution (CC BY) license.
-
 ## Citation {#citation}
 
+::: {.cite-box}
 Zhu, J.; Zhu, Y.; Chen, Z.; Wu, S.; Fang, X.; Yao, Y. (2022). Progress in the Preparation and Modification of Zinc Ferrites Used for the Photocatalytic Degradation of Organic Pollutants. *International Journal of Environmental Research and Public Health*, 19, 10710. [doi:10.3390/ijerph191710710](https://doi.org/10.3390/ijerph191710710)
+
+**Full text.** The published version is in this folder as [zhu-2022-ijerph.pdf](zhu-2022-ijerph.pdf). Open access under CC BY 4.0; © 2022 by the authors, licensee MDPI, Basel, Switzerland.
+
+**AI assistance.** This page was drafted by AI from the published open-access paper (text, tables and figure captions) and then checked and edited by me. The four figures were cropped from the PDF by script and copied here unchanged; they are the authors' own drawings and bibliometric summary. Every number was traced back to a section or a table of the paper; the scope table and the "what I would do differently" points are my own reading, not the paper's claims.
+:::
