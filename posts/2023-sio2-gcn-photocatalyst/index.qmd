@@ -1,0 +1,105 @@
+---
+title: "A SiO2/GCN photocatalyst for ultra-high concentration dye wastewater"
+description: "Master's work at Ningbo University: a SiO2/graphitic carbon nitride nanocomposite that decolourised 99 % of a 300 mg/L rhodamine B solution in 40 min without any adsorbent."
+date: 2023-08-22
+categories: [photocatalysis, materials, wastewater, experiment]
+image: paper-fig-05.png
+---
+
+## Summary
+
+For my master's at the Faculty of Maritime and Transportation, Ningbo University, we made a **SiO<sub>2</sub>/graphitic carbon nitride (GCN) nanocomposite** by ultrasonic mixing followed by a solvothermal treatment, and used it to photodegrade **rhodamine B (RhB)** in water under visible light (λ > 400 nm). The design idea is that GCN absorbs visible light and generates electron–hole pairs, while SiO<sub>2</sub> acts as an electron trap that suppresses recombination. The photoluminescence intensity of the composite was quenched by **≈10 %** relative to bare GCN (Section 3.1.3).
+
+Key numbers, all from the paper:
+
+- At **20 mg L<sup>−1</sup>** RhB with 20 mg catalyst, the default composite (SiO<sub>2</sub>/GCN 0.5) reached **91.0 %** degradation, against **64.8 %** for bare GCN and **9.8 %** for bare SiO<sub>2</sub>; a blank without catalyst degraded almost nothing (Section 3.2, Fig. 4c).
+- The best synthesis conditions were **120 °C** hydrothermal temperature (**86.9 %** at 20 min) and **9 h** hydrothermal time (**95.0 %**) (Section 3.2, Fig. 4d,e).
+- At the ultra-high concentration of **300 mg L<sup>−1</sup>**, **300 mg** of catalyst brought the absorbance below 1 % in **40 min** (Section 3.4 and Table 1, Fig. 4h). TOC fell to **71.3 %** of its initial value after 40 min and then flattened (Fig. 4i).
+- Over five cycles the 20-min degradation rate fell from **95.0 %** to **70.13 %** (Section 3.2, Fig. 4f).
+
+The paper presents the 300 mg L<sup>−1</sup> test as the first RhB photodegradation at that concentration without an adsorbent (abstract and Section 3.4). That is the authors' claim, not an independent benchmark.
+
+## My role
+
+**First author.** The paper's Author Contributions statement gives my contribution as: *investigation, experimentation, data curation, writing – original draft*. Yingying Zhu (朱莹莹) is the corresponding author and supervised the work.
+
+The other contributions, for completeness: Yifan Zhou and Chaoran Li — investigation, data curation, validation; Geng Chen — validation, investigation; Xinbao Li — conceptualization, methodology, writing – review & editing.
+
+## Materials and methods
+
+All values below are from Sections 2.1–2.3 of the paper.
+
+| Item | Setting |
+|---|---|
+| GCN synthesis | 16 g urea precursor in a covered quartz crucible, muffle furnace at 550 °C for 3 h, ramp 10 °C min<sup>−1</sup>; product crushed |
+| SiO<sub>2</sub> synthesis | Improved Stöber method: 80 mL ethanol + 20 mL H<sub>2</sub>O + 1.6 mL ammonia + 3.2 mL tetraethyl silicate, stirred 6 h; washed with ethanol, dried under vacuum at 80 °C, calcined at 600 °C for 3 h (ramp 5 °C min<sup>−1</sup>) |
+| Composite synthesis | 0.25 g SiO<sub>2</sub> in 60 mL solvent, sonicated 20 min; GCN added (X = 0.05, 0.15, 0.25, 0.5 g), sonicated another 30 min; solvothermal in a 100 mL PTFE-lined autoclave, ramp 2 °C min<sup>−1</sup> |
+| Variables | Hydrothermal temperature: room temperature, 120, 160, 200 °C; time: 0, 3, 6, 9, 12 h. Default sample "SiO<sub>2</sub>/GCN" = X = 0.5 |
+| Structure | XRD (SmartLab 3 kW, Cu Kα); XPS (Thermo Scientific ESCA Lab250, monochromatic Al Kα) |
+| Morphology and texture | SEM (Quanta 400 FEG); EDS and elemental mapping; N<sub>2</sub> adsorption–desorption (Micromeritics ASAP 2020 Plus HD88, 77 K) |
+| Optical | UV-vis DRS (lambda 950); PL (Edinburgh F-4700, excitation 371 nm) |
+| Reactor | CEL-APR100 workstation; 300 W Xe lamp with 400 nm cutoff filter, lamp-to-sample distance 15 cm, continuous magnetic stirring |
+| Photocatalysis | 20 mg catalyst in 100 mL RhB solution (20 mg L<sup>−1</sup>); 30 min dark adsorption before irradiation; 10 mL sampled every 10 min (the curves in Fig. 4 run to 60 min), centrifuged at 5000 rpm for 3 min, supernatant measured in a cuvette (UV-vis 722N) |
+| Analysis wavelength | 554 nm (RhB peak, independent of concentration) |
+| Ultra-high concentration series | Same protocol with RhB at 300 mg L<sup>−1</sup>; catalyst dosage varied 100–600 mg; TOC on a Multi N/C 2100 |
+| Scavengers | p-BQ 0.025 mM (<sup>˙</sup>O<sub>2</sub><sup>−</sup>), EDTA-Na<sub>2</sub> 0.300 mM (h<sup>+</sup>), AIP 0.300 mM (<sup>˙</sup>OH), KBrO<sub>3</sub> 0.300 mM (e<sup>−</sup>) |
+
+There is no mesh or grid here — this is a bench experiment, not a simulation, so the "mesh" item of this site's usual checklist does not apply. The analogous convergence check is the dark-adsorption step: the paper shows that adsorption reaches equilibrium within 20 min and therefore allows 30 min before switching the lamp on (Section 3.2, Fig. 4b).
+
+## Reference and error
+
+**Reference sample.** No certified reference material and no in-house benchmark catalyst were used. The controls are bare **GCN**, bare **SiO<sub>2</sub>**, and a **blank** of RhB with no catalyst stirred under the same visible light, plus a dark-adsorption run. Table 1 lists literature photocatalysts next to this work, but those entries used different lamps, dye concentrations and dosages, so that comparison is qualitative rather than a controlled benchmark.
+
+**Error.** **The paper does not report replicate runs or error bars.** The degradation curves appear to be single runs, and the only repeated measurement is the five-cycle stability test, where the drop from 95.0 % to 70.13 % mixes real deactivation with catalyst loss during sampling (5 mL removed per cycle). Treat the percentages as relative trends from one laboratory rather than as values with a stated uncertainty.
+
+## Results from the paper {#results-from-the-paper}
+
+### Structure, composition and morphology
+
+![Fig. 1 (paper). XRD patterns of SiO2, GCN and SiO2/GCN (a); XPS survey of SiO2/GCN (b); high-resolution C 1s (c), N 1s (d), O 1s (e) and Si 2p (f) spectra.](paper-fig-01.png){width=100%}
+
+![Fig. 2a–c (paper). EDS spectrum (a), elemental maps of C, N, O and Si in SiO2/GCN (b), and SEM image of SiO2 (c).](paper-fig-02.png){width=100%}
+
+![Fig. 2d–f (paper). SEM images of GCN (d) and SiO2/GCN (e) with a higher-magnification inset, and N2 adsorption–desorption isotherms (f).](paper-fig-03.png){width=100%}
+
+### Optical properties and charge separation
+
+![Fig. 3 (paper). UV-vis DRS spectra (a), Tauc plots from the DRS data (b), and PL spectra at 371 nm excitation (c) for GCN and SiO2/GCN.](paper-fig-04.png){width=100%}
+
+### Photocatalytic performance
+
+![Fig. 4 (paper). RhB absorbance spectra at different concentrations (a); dark adsorption (b); degradation with different SiO2/GCN ratios (c), hydrothermal temperatures (d) and hydrothermal times (e); five-cycle stability (f); scavenger tests (g); time to decolourise 99 % of a 300 mg L−1 RhB solution at different catalyst dosages (h); TOC of 300 mg L−1 RhB versus time (i).](paper-fig-05.png){width=100%}
+
+### Degradation pathway and mechanism
+
+![Fig. 5a,b (paper). LC–MS spectrum of RhB degradation with the observed m/z peaks (a) and the proposed degradation pathway over SiO2/GCN (b).](paper-fig-06.png){width=100%}
+
+::: {layout-ncol=3}
+![Fig. 5c (paper). Band positions of GCN and SiO2/GCN.](paper-fig-07.png){width=100%}
+![Fig. 5d (paper). XPS valence-band spectra of GCN and SiO2/GCN.](paper-fig-08.png){width=100%}
+![Fig. 5e (paper). Schematic of the proposed photocatalytic mechanism.](paper-fig-09.png){width=100%}
+:::
+
+*Figures reproduced from Zhu et al. (2023) with acknowledgement; © The Royal Society of Chemistry 2023.*
+
+The mechanism in Fig. 5e is the authors' interpretation: photogenerated electrons migrate to the GCN conduction band, SiO<sub>2</sub> traps electrons and extends the light path, and the surviving holes and superoxide radicals attack the dye. The scavenger test in Fig. 4g is the experimental evidence for that picture. With p-BQ (a <sup>˙</sup>O<sub>2</sub><sup>−</sup> scavenger) only **19 %** of the RhB was degraded within 10 min, a **39.5 %** drop relative to the run without p-BQ, while AIP (the <sup>˙</sup>OH scavenger) barely changed the rate — consistent with the paper's conclusion that e<sup>−</sup> and <sup>˙</sup>O<sub>2</sub><sup>−</sup> dominate this degradation.
+
+## What I would do differently today
+
+- **Report replicates and an uncertainty.** Every rate here is a single run without an error bar. Triplicate runs of the 20 mg L<sup>−1</sup> comparison (91.0 % vs 64.8 %) would show whether the ranking of the SiO<sub>2</sub> loadings is real, since 88.1–91.0 % across three loadings is a narrow spread.
+- **Separate adsorption, decolourisation and mineralisation.** TOC only reached 71.3 % and then plateaued while the colour disappeared; that gap is the interesting part. I would follow TOC longer, close the carbon balance, and quantify how much RhB is merely adsorbed on the catalyst rather than degraded.
+- **Test a matrix closer to real printing and dyeing wastewater.** The 300 mg L<sup>−1</sup> level was chosen by converting a reported factory COD of 538.2 mg L<sup>−1</sup> into an equivalent RhB concentration of 235.33 mg L<sup>−1</sup>, but the experiments used a pure RhB solution. Salts, auxiliaries and pH would change both adsorption and radical chemistry, and a reuse test with proper catalyst separation would make the cycling numbers meaningful.
+
+## AI assistance
+
+This page was drafted by AI from the published paper (text, tables and figure captions extracted into `sources/2023-sio2-gcn/`). The figures were cropped from the publisher PDF by script and saved as `paper-fig-NN.png`; they are reproduced from the published article with acknowledgement. The summary, methods table, limitations and this note were written with AI help and checked by me against the paper. No unpublished data are included.
+
+## Full text
+
+The published version is available from the publisher via the DOI link below.
+
+[doi:10.1039/d3re00325f](https://doi.org/10.1039/d3re00325f)
+
+## Citation {#citation}
+
+Zhu J., Zhu Y., Zhou Y., Li C., Chen G., Li X. (2023). Efficient photocatalytic degradation of ultra-high concentration printing and dyeing wastewater using a SiO<sub>2</sub>/GCN nanocomposite. *Reaction Chemistry & Engineering*, 8, 3060–3070. [doi:10.1039/d3re00325f](https://doi.org/10.1039/d3re00325f)

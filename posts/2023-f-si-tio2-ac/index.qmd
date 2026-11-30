@@ -1,0 +1,127 @@
+---
+title: "F- and Si-co-doped TiO2 on activated carbon for methyl orange photodegradation"
+description: "A one-step solvothermal route to F-Si-TiO2/AC. The co-doped composite degraded 97.7 % of methyl orange under visible light in 70 min, with a band gap of 2.70 eV and 84.7 % activity retained after five reuse cycles."
+date: 2023-07-02
+categories: [photocatalysis, materials, TiO2, experimental]
+image: paper-fig-06.png
+---
+
+## Summary
+
+This paper reports a low-cost photocatalyst for azo-dye wastewater: fluorine- and silicon-co-doped TiO2 loaded on activated carbon (**F-Si-TiO2/AC**), made in one step by a solvothermal route. The idea is that F creates surface acid sites and Ti³⁺ states that widen visible-light absorption, Si acts as an electron trap that slows electron–hole recombination, and the AC support adsorbs the dye and makes the powder easy to recover.
+
+Key numbers, all from the paper:
+
+- Dark adsorption of methyl orange (MO) reached **57 %** after 60 min in the dark (Section 2.6).
+- Under visible light the composite degraded **97.7 %** of MO in **70 min** at the optimal preparation conditions (Abstract, Section 2.6.1, Conclusions).
+- The pseudo-first-order rate constant was **318.0 × 10⁻⁴ min⁻¹**, against **57.8 × 10⁻⁴ min⁻¹** for TiO2/AC made without the dopants (Table 3).
+- The band gap narrowed from **2.85 eV** (TiO2/AC) to **2.70 eV** (Section 2.5, Table 3).
+- COD mineralization reached **95.14 %** after 80 min, while decolorization reached 99.97 % (Section 2.7).
+- After five reuse cycles the degradation efficiency was still **84.7 %** (Section 2.6.6).
+- In the presence of interfering ions the worst case was HCO3⁻, with **64.0 %** degradation after 70 min (Section 2.6.5).
+
+## My role
+
+First author.
+
+The paper's Author Contributions (CRediT) section credits me (J.Z.) with the **investigation, the experiments, data curation and the original draft**. I am the first author; the work was done during my master's at the Faculty of Maritime and Transportation, Ningbo University, with Yingying Zhu as corresponding author.
+
+## Materials and methods
+
+| Item | Setting |
+|---|---|
+| Support | Activated carbon (Macklin), ground and screened to < 100 nm; washed in DI water at 80 °C for 2 h, dried at 100 °C (Sections 3.1, 3.2) |
+| Synthesis route | One-step solvothermal. Solution A: 48 mL absolute ethanol + 2.0 mL glacial acetic acid + ammonium fluoride + tetraethyl orthosilicate. Solution B: 20 mL absolute ethanol + 2.0 mL glacial acetic acid + 6.8 mL tetrabutyl titanate. 1 g of pretreated AC added to B, A dropped into B, stirred 1 h (Section 3.3) |
+| Hydrothermal / drying | Teflon-lined autoclave (route diagram in Fig. 15: 180 °C, 12 h), then centrifuged, washed with DI water and dried overnight at 105 °C for 8 h (Section 3.3) |
+| Control samples | TiO2/AC made the same way without ammonium fluoride or tetraethyl orthosilicate; single-doped F-TiO2/AC and Si-TiO2/AC; commercial P25 as the undoped TiO2 reference |
+| Optimal doping | Mass ratio F : Si : TiO2 = **0.6 : 0.1 : 1** (Section 2.6.2) |
+| Structure / morphology | XRD (Bruker D8 Advance), SEM and EDS (Hitachi S4800) (Section 3.4) |
+| Surface area / porosity | N2 adsorption–desorption, Micromeritics ASAP 2020 Plus HD88 (Section 3.4) |
+| Functional groups | FTIR, Agilent Cary660 (Section 3.4) |
+| Optical properties | UV–vis, Perkin Elmer Lambda 950; band gap by the Kubelka–Munk method (Sections 2.5, 3.4) |
+| Light source | 300 W high-pressure Xe lamp, "visible light irradiation" (Section 3.6). No optical filter, irradiance or spectrum is reported |
+| Pollutant | Methyl orange in DI water, 10, 15, 20 and 25 mg/L, 100 mL (Sections 3.5, 3.6) |
+| Catalyst dosage | 10 mg per 100 mL (Section 3.6) |
+| Mixing / dark step | 500 rpm in the dark for 60 min to reach adsorption–desorption equilibrium (Sections 3.5, 3.6) |
+| Irradiation time | 70 min (80 min for the COD run in Section 2.7) |
+| Quantification | UV–vis absorbance at 463 nm; degradation efficiency = 100 % × (C0 − Ct)/C0 (Equation 4) |
+
+## Reference and error
+
+**Control samples.** The comparison is against (i) commercial **P25** TiO2, (ii) **TiO2/AC** prepared by the identical route without the F and Si precursors, and (iii) the single-doped **F-TiO2/AC** and **Si-TiO2/AC**. All samples were tested in the same reactor and MO solution, so the reported efficiencies are internally comparable.
+
+**Mesh.** Not applicable: every result here is a bench experiment, not a simulation, so there is no mesh or mesh-independence study.
+
+**Replicates and error bars.** The paper does not report the number of repeated runs and shows no error bars in any figure. The only repeat measurement is the reuse test (five consecutive runs, Section 2.6.6), which is a single series per cycle, not a replicate set. Kinetics are fitted as pseudo-first-order but no fit statistics or confidence intervals are given. **Not reported in the paper (论文未报告).**
+
+## Results from the paper
+
+All figures below are cropped from the published paper; no panel was redrawn or altered.
+
+### Structure and optical properties
+
+::: {layout-ncol=3}
+![Fig. 1 (paper). SEM images of (a) AC, (b) TiO2/AC, (c) F-Si-TiO2/AC and (d) EDS of F-Si-TiO2/AC.](paper-fig-01.png){width=100%}
+![Fig. 2 (paper). XRD patterns of P25, TiO2/AC, F-TiO2/AC, Si-TiO2/AC and F-Si-TiO2/AC.](paper-fig-02.png){width=100%}
+![Fig. 5 (paper). (a) UV–vis absorption spectra and (b) band gap energy of the four samples.](paper-fig-05.png){width=100%}
+:::
+
+Figures from Zhu et al. (2023), CC BY 4.0.
+
+The EDS mapping in Fig. 1d gives C 89.63, O 6.04, Si 1.73, Ti 1.46 and F 1.14 wt%, and Fig. 5b places the band gaps at 2.70, 2.80, 2.85 and 3.32 eV for F-Si-TiO2/AC, F-TiO2/AC, TiO2/AC and Si-TiO2/AC respectively.
+
+### Photocatalytic performance
+
+::: {layout-ncol=3}
+![Fig. 6 (paper). (a) Dark adsorption, (b) photocatalytic degradation and (c) kinetic fits for MO under visible light.](paper-fig-06.png){width=100%}
+![Fig. 7 (paper). MO degradation after 70 min versus (a) F doping, (b) Si doping, (c) initial MO concentration and (d) initial pH.](paper-fig-07.png){width=100%}
+![Fig. 8 (paper). Effect of solutions containing different ions: (a) cations, (b) anions.](paper-fig-08.png){width=100%}
+:::
+
+Figures from Zhu et al. (2023), CC BY 4.0.
+
+F-Si-TiO2/AC is the green curve in Fig. 6b and the steepest line in Fig. 6c (k = 0.0318 min⁻¹, as printed on the panel). Fig. 7a,b fix the optimal F : Si : TiO2 mass ratio at 0.6 : 0.1 : 1; Fig. 7c shows the efficiency falling from 99.6 % at 10 mg/L to 73.9 % at 25 mg/L after 50 min; Fig. 7d peaks at pH 5.5. In Fig. 8 only Ca²⁺ promotes degradation (98.32 %), and HCO3⁻ is the strongest inhibitor (64.0 % after 70 min).
+
+### Stability and mineralization
+
+::: {layout-ncol=3}
+![Fig. 9 (paper). Reusability of F-Si-TiO2/AC for the photodegradation of MO.](paper-fig-09.png){width=100%}
+![Fig. 10 (paper). Mineralization percent of MO on the F-Si-TiO2/AC sample.](paper-fig-10.png){width=100%}
+![Fig. 11 (paper). Degradation rate of MO with different scavengers.](paper-fig-11.png){width=100%}
+:::
+
+Figures from Zhu et al. (2023), CC BY 4.0.
+
+Fig. 10 plots absorbance and COD on the same axes: the COD curve follows the decolorization but stays slightly above it, which is the gap between decolorization and full mineralization. In Fig. 11 degradation stays at 99.7 % with no scavenger but drops to 70.6 % with the ·O2⁻ scavenger, 72 % with ·OH and 82 % with h⁺; the paper concludes that ·O2⁻ and ·OH are the main active species and h⁺ plays a minor part.
+
+### Mechanism and preparation route
+
+::: {layout-ncol=3}
+![Fig. 13 (paper). Possible photocatalytic degradation pathways of MO.](paper-fig-13.png){width=100%}
+![Fig. 14 (paper). Schematic of the synergistic effect during MO photodegradation on F-Si-TiO2/AC.](paper-fig-14.png){width=100%}
+![Fig. 15 (paper). Schematic diagram of the preparation route.](paper-fig-15.png){width=100%}
+:::
+
+Figures from Zhu et al. (2023), CC BY 4.0.
+
+Fig. 13 annotates the main LC–MS peaks (m/z 304, 290, 276, 254, 201, 196, 173 and 156) along demethylation, aromatic-ring cleavage and deamination routes that end at CO2 and H2O. Fig. 14 is the proposed mechanism: F introduces a new level in the gap that lowers the band gap, Si acts as an electron trap, and the AC support accepts electrons and keeps the carriers apart. Fig. 15 is the one-step route from the F and Si precursors and tetrabutyl titanate to the dried composite.
+
+## What I would do differently today
+
+- **Report replicates and error bars.** Every degradation percentage is a single run, yet differences between samples are quoted to 0.1 %. Three independent syntheses per sample, with the mean and standard deviation, would show which differences (for example 97.7 % vs 89.8 %) are real.
+- **Characterise the light source.** "300 W Xe lamp, visible light" without a filter cut-off, irradiance or spectrum is not enough to reproduce the 70 min run or to compare with other papers. I would report the spectral irradiance at the reactor and the optical path.
+- **Tie the mechanism to direct evidence.** The F/Si synergy is inferred from band-gap shifts and scavenger tests, and the pathways come from LC–MS peak assignment. EPR spin trapping for ·OH and ·O2⁻, plus XPS for Ti³⁺ and the F bonding state, would test the proposed mechanism rather than illustrate it.
+
+## AI assistance
+
+This page was drafted by AI from the published paper. The figures were cropped out of the paper PDF by a script (`tools/crop_figures.py` plus a page-band cropping script for the vector-drawn figures); no figure was redrawn or altered. I checked the text, the figure-to-caption mapping and every number against the paper. No new experiments or unpublished data are included.
+
+## Full text
+
+- PDF: [zhu-2023-molecules.pdf](zhu-2023-molecules.pdf)
+
+Open access under CC BY 4.0.
+
+## Citation {#citation}
+
+Zhu J., Zhu Y., Zhou Y., Wu C., Chen Z., Chen G. (2023). Synergistic promotion of photocatalytic degradation of methyl orange by fluorine- and silicon-doped TiO2/AC composite material. *Molecules*, 28(13), 5170. [doi:10.3390/molecules28135170](https://doi.org/10.3390/molecules28135170)
